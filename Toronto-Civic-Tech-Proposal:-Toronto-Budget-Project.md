@@ -29,7 +29,7 @@ Document created by Henrik Bechmann, Sunday July 26, 2015.
 
 ## Background
 
-On July 21 at the first regular Toronto Civic Tech meeting I (Henrik) proposed a project to help make the Toronto Budget process more accessible to the people of Toronto. In aid of this I offered my research into A Better Taxonomy for the Toronto Budget. Since then many more resources have come to light
+On July 21 at the first regular Toronto Civic Tech meeting I (Henrik) proposed a project to help make the Toronto Budget process more accessible to the people of Toronto. In aid of this I offered my research into [A Better Taxonomy for the Toronto Budget](https://drive.google.com/open?id=0B208oCU9D8Ouc0JvVERXVWVsRW8). Since then many more resources have come to light.
 
 ## Purpose
 
@@ -43,7 +43,7 @@ The mission of this project is to provide a concrete assist to the Toronto Budge
 
 ## Mandate
 
-As pointed out in the BetterBudgetTo paper (page 3 under “participation”), Toronto City Council specifically requested City officers to report back to the Budget Committee on “a comprehensive community consultation process for priority setting for both spending and investment for the multi-year 2016, 2017 and 2018 budgets” (reference, see item 2). This provides an opportunity for a Civic Tech project (and partners) to contribute.
+As pointed out in the [BetterBudgetTo](http://www.google.com/url?q=http%3A%2F%2Fwww.betterbudget.ca%2Fwp-content%2Fuploads%2F2015%2F05%2FReview-of-the-Budget-Process-2015.pdf&sa=D&sntz=1&usg=AFQjCNEZuDc7u4QKA6GXw9lB37oyJfWxsA) paper (page 3 under “participation”), Toronto City Council specifically requested City officers to report back to the Budget Committee on “a comprehensive community consultation process for priority setting for both spending and investment for the multi-year 2016, 2017 and 2018 budgets” ([reference](http://www.google.com/url?q=http%3A%2F%2Fapp.toronto.ca%2Ftmmis%2FviewAgendaItemHistory.do%3Fitem%3D2015.EX1.7&sa=D&sntz=1&usg=AFQjCNEr-XJPIB0a-YQQutbbT686WQp-UQ), see item 2). This provides an opportunity for a Civic Tech project (and partners) to contribute.
 
 
 ## Status
@@ -66,12 +66,13 @@ People who are committed to this project, assuming sufficient resources are made
 ## Design Tools
 
 Here are some of the design tools that could be used to provide an initial focus:
-Business analysis, to provide background information on the budget process, its actors, and some suggestions for requirements. Much of this has been done with the BetterBudgetTo paper
-Impact mapping, to develop progressive focus on target audiences and features.
-Design Studio or some other persona-based approach to provide further detail into user interactions
+- [Business analysis](https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FBusiness_analysis&sa=D&sntz=1&usg=AFQjCNGyN9jAfP6ZmAB5CX_RK0w6XtViiw), to provide background information on the budget process, its actors, and some suggestions for requirements. Much of this has been done with the [BetterBudgetTo paper](http://www.betterbudget.ca/wp-content/uploads/2015/05/Review-of-the-Budget-Process-2015.pdf)
+- [Impact mapping](http://www.google.com/url?q=http%3A%2F%2Fimpactmapping.org%2F&sa=D&sntz=1&usg=AFQjCNGhrZ5cs5vNlKvJFl_6l9NaWuGm5g), to develop progressive focus on target audiences and features.
+- [Design Studio](http://www.uie.com/articles/design_studio_methodology/) or some other persona-based approach to provide further detail into user interactions
 
 As that develops, 
-Behaviour Driven Development can offer breakouts of Stories and Scenarios suitable for detailed project management, and if the project is the foundation for something complex, Domain Driven Design for a highly clarified core that can be leveraged for future expansion.
+- [Behaviour Driven Development](https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FBehavior-driven_development&sa=D&sntz=1&usg=AFQjCNFBOz0JS1sFjDFKNT20mWWpNMF5Ag) can offer breakouts of Stories and Scenarios suitable for detailed project management 
+- and if the project is the foundation for something complex, Domain Driven Design for a highly clarified core that can be leveraged for future expansion.
 
 ## Some Relevant Questions
 
