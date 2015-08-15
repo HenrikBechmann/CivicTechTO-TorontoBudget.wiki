@@ -1,5 +1,9 @@
 Welcome to the CivicTechTO-TorontoBudget wiki!
 
-A repository of planning documents
+The mission of this project is to provide a concrete assist to the Toronto Budget process which will make it easier for Toronto citizens to contribute.
+
+This wiki is a repository of planning documents for the project.
 
 - [Toronto Civic Tech Proposal: Toronto Budget Project](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Toronto-Civic-Tech-Proposal:-Toronto-Budget-Project), maintained by Henrik
+
+
