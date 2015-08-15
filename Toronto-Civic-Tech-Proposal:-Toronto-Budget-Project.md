@@ -72,7 +72,7 @@ Here are some of the design tools that could be used to provide an initial focus
 
 As that develops, 
 - [Behaviour Driven Development](https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FBehavior-driven_development&sa=D&sntz=1&usg=AFQjCNFBOz0JS1sFjDFKNT20mWWpNMF5Ag) can offer breakouts of Stories and Scenarios suitable for detailed project management 
-- and if the project is the foundation for something complex, Domain Driven Design for a highly clarified core that can be leveraged for future expansion.
+- and if the project is the foundation for something complex, [Domain Driven Design](https://www.google.com/url?q=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FDomain-driven_design&sa=D&sntz=1&usg=AFQjCNFwaqefwB1iZt2FNlGn6XGe786XBg) for a highly clarified core that can be leveraged for future expansion.
 
 ## Some Relevant Questions
 
@@ -84,17 +84,17 @@ As that develops,
 
 ## Resources
 
-A more accessible taxonomy for City of Toronto Budget Summaries, February 26, 2015. Henrik Bechmann; link
-New Report: Putting the public back in public budgeting, May 29, 2015, by BetterBudgetTo; link
-Towards a more visionary, participatory, and accessible budget process for the City of Toronto A consultation paper, Feb 14 2014, by BetterBudgetTo; link
-Civic tech tools for better city budgets (slide deck), June 16, 2015, Matthew Gray & Asher Zafar; link
+- A more accessible taxonomy for City of Toronto Budget Summaries, February 26, 2015. Henrik Bechmann; [link](https://drive.google.com/open?id=0B208oCU9D8Ouc0JvVERXVWVsRW8)
+- New Report: Putting the public back in public budgeting, May 29, 2015, by [BetterBudgetTo](http://www.google.com/url?q=http%3A%2F%2Fwww.betterbudget.ca%2F&sa=D&sntz=1&usg=AFQjCNHAO-dBFNmSY0M_2lf5Ng3pIy0vgw); [link](http://www.google.com/url?q=http%3A%2F%2Fwww.betterbudget.ca%2Fnew-report-putting-the-public-back-in-public-budgeting%2F&sa=D&sntz=1&usg=AFQjCNFo0PzMaZ_fbohI8hvrsfLA7bDsJw)
+- Towards a more visionary, participatory, and accessible budget process for the City of Toronto A consultation paper, Feb 14 2014, by [BetterBudgetTo](http://www.google.com/url?q=http%3A%2F%2Fwww.betterbudget.ca%2F&sa=D&sntz=1&usg=AFQjCNHAO-dBFNmSY0M_2lf5Ng3pIy0vgw); [link](http://www.google.com/url?q=http%3A%2F%2Fwww.betterbudget.ca%2FResources%2FBBTO_consultation_paper.pdf&sa=D&sntz=1&usg=AFQjCNElrFOtXC38oug96vA1qAAKQ9lLNQ)
+- Civic tech tools for better city budgets (slide deck), June 16, 2015, Matthew Gray & Asher Zafar; [link](http://www.google.com/url?q=http%3A%2F%2Fwww.slideshare.net%2Fmdhgray%2Fcivic-tech-tools-for-better-city-budgets&sa=D&sntz=1&usg=AFQjCNEhuAZD2Wh1C7SuDvwRxQ9g67uSMg)
 
 ## Third parties
 
-- Code for Canada - codeforcanada.org
-- Digital Urbanism Toronto - Monthly Meetup
-- Open Toronto - Meetup
-- Civic Access - mailing list (the mailing list that started it all)
+- Code for Canada - [codeforcanada.org](http://www.google.com/url?q=http%3A%2F%2Fcodeforcanada.org%2F&sa=D&sntz=1&usg=AFQjCNEkhO5XI7k4IeIZ70-JFAr0I9fW1A)
+- Digital Urbanism Toronto - [Monthly Meetup](http://www.google.com/url?q=http%3A%2F%2Fwww.meetup.com%2FDigital-Urbanism%2F&sa=D&sntz=1&usg=AFQjCNHh3T5RfnhNjlnxVS74mGr0S2LSbw)
+- Open Toronto - [Meetup](http://www.google.com/url?q=http%3A%2F%2Fwww.meetup.com%2Fopentoronto%2F&sa=D&sntz=1&usg=AFQjCNH0kImCVMZJFCThiCngOgi7Cblsiw)
+- Civic Access - [mailing list](http://www.google.com/url?q=http%3A%2F%2Flists.pwd.ca%2Fmailman%2Flistinfo%2Fcivicaccess-discuss&sa=D&sntz=1&usg=AFQjCNHmIY_xWdA0uabiS8g5W2z9BODUxg) (the mailing list that started it all)
 
 ## Project Focus Options
 
