@@ -4,34 +4,34 @@ Document created by Henrik Bechmann, Sunday July 26, 2015.
 
 ## Contents
 
-- Contents
-- Background
-- Purpose
-- Mission
-- Mandate
-- Status
-- Workgroup
-- Design Tools
-- Some Relevant Questions
-- Resources
-- Project Focus Options
-
-1. What can we do for councillors
-2. Community asset utilization
-3. program improvements
-4. participatory budgeting - ward citizens vote on where capital budget goes
-5. budget taxonomy
-6. toronto budget process information portal
-7. front line worker portal as ‘suggestion box’
-8. bureaucracy hacks
-
-- Tasks
-- Appendix A: BDD stories
+- [Contents](#contents)
+- [Background](#background)
+- [Purpose](#purpose)
+- [Mission](#mission)
+- [Mandate](#mandate)
+- [Status](#status)
+- [Workgroup](#workgroup)
+- [Design Tools](#design-tools)
+- [Some Relevant Questions](#some-relevant-questions)
+- [Resources](#resources)
+- [Third parties](#third-parties)
+- [Project Focus Options](#project-focus-options)
+    1. What can we do for councillors
+    2. Community asset utilization
+    3. program improvements
+    4. participatory budgeting - ward citizens vote on where capital budget goes
+    5. budget taxonomy
+    6. toronto budget process information portal
+    7. front line worker portal as ‘suggestion box’
+    8. bureaucracy hacks
+- [Tasks](#tasks)
+- [Appendix A: BDD stories](#appendix-a-bdd-stories)
 
 ## Background
 
 On July 21 at the first regular Toronto Civic Tech meeting I (Henrik) proposed a project to help make the Toronto Budget process more accessible to the people of Toronto. In aid of this I offered my research into A Better Taxonomy for the Toronto Budget. Since then many more resources have come to light
-Purpose
+
+## Purpose
 
 The purpose of this document is to provide a basis for creating a concrete project plan for this project. I will provide edit rights to Civic Tech members who wish to participate.
 
@@ -80,14 +80,15 @@ Behaviour Driven Development can offer breakouts of Stories and Scenarios suitab
 3.     If not, what problem may be high-impact/feasible for us to observe? To eventually develop a solution for?
 
 (thanks to Asher for these)
-Resources
+
+## Resources
 
 A more accessible taxonomy for City of Toronto Budget Summaries, February 26, 2015. Henrik Bechmann; link
 New Report: Putting the public back in public budgeting, May 29, 2015, by BetterBudgetTo; link
 Towards a more visionary, participatory, and accessible budget process for the City of Toronto A consultation paper, Feb 14 2014, by BetterBudgetTo; link
 Civic tech tools for better city budgets (slide deck), June 16, 2015, Matthew Gray & Asher Zafar; link
 
-## Other third parties:
+## Third parties
 
 - Code for Canada - codeforcanada.org
 - Digital Urbanism Toronto - Monthly Meetup
