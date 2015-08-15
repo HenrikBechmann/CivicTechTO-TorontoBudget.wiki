@@ -2,19 +2,20 @@
 
 Document created by Henrik Bechmann, Sunday July 26, 2015.
 
-Contents
+## Contents
 
-Contents
-Background
-Purpose
-Mission
-Mandate
-Status
-Workgroup
-Design Tools
-Some Relevant Questions
-Resources
-Project Focus Options
+- Contents
+- Background
+- Purpose
+- Mission
+- Mandate
+- Status
+- Workgroup
+- Design Tools
+- Some Relevant Questions
+- Resources
+- Project Focus Options
+
 1. What can we do for councillors
 2. Community asset utilization
 3. program improvements
@@ -23,8 +24,9 @@ Project Focus Options
 6. toronto budget process information portal
 7. front line worker portal as ‘suggestion box’
 8. bureaucracy hacks
-Tasks
-Appendix A: BDD stories
+
+- Tasks
+- Appendix A: BDD stories
 
 ## Background
 
@@ -57,9 +59,9 @@ People who are committed to this project, assuming sufficient resources are made
 
 ## Members:
 
-Henrik Bechmann
-Asher Zafar
-Matthew Gray
+- Henrik Bechmann
+- Asher Zafar
+- Matthew Gray
 
 ## Design Tools
 
@@ -87,10 +89,10 @@ Civic tech tools for better city budgets (slide deck), June 16, 2015, Matthew Gr
 
 ## Other third parties:
 
-Code for Canada - codeforcanada.org
-Digital Urbanism Toronto - Monthly Meetup
-Open Toronto - Meetup
-Civic Access - mailing list (the mailing list that started it all)
+- Code for Canada - codeforcanada.org
+- Digital Urbanism Toronto - Monthly Meetup
+- Open Toronto - Meetup
+- Civic Access - mailing list (the mailing list that started it all)
 
 ## Project Focus Options
 
@@ -135,19 +137,19 @@ Why:
 
 Goals generated during Aug 4 workshop session
 
-It’s public money, and the public has a right to know
-People have needs, that may or may not be helped by current budget allocations
-Impossible to have informed discussion without ready access to relevant information
-Impossible to assess value without access to relevant information
+- It’s public money, and the public has a right to know
+- People have needs, that may or may not be helped by current budget allocations
+- Impossible to have informed discussion without ready access to relevant information
+- Impossible to assess value without access to relevant information
 
 Restated for discussion purposes, by Henrik, August 6:
 
 In time for the 2017 budget cycle:
 
-support the right to know by providing public access to operating and capital budgets through natural taxonomy 
-support assessment of needs support by providing links between high level budget and local assets and resources
-support informed debate by making easily accessible budget trends available
-support value assessment by providing links between high level budget and performance reports
+- support the right to know by providing public access to operating and capital budgets through natural taxonomy 
+- support assessment of needs support by providing links between high level budget and local assets and resources
+- support informed debate by making easily accessible budget trends available
+- support value assessment by providing links between high level budget and performance reports
 
 Who:
 general public
@@ -159,6 +161,7 @@ city staff
 
 How:
 encourage use of plain language
+
 What: 
 connect taxonomy to community access maps?
 
@@ -172,17 +175,17 @@ consider cultural comparisons to European models, and look at European hacks, to
 ## Tasks
 
 review local budget explainer material, and usage of material in public consultations
-Examples:
-City of Toronto material 
-toronto star budget explainers
+### Examples:
+- City of Toronto material 
+- toronto star budget explainers
 
 
 ## Appendix A: BDD stories
 
 INVEST:
-Independent
-Negotiable
-Valuable
-Estimable
-Small
-Testable
+- Independent
+- Negotiable
+- Valuable
+- Estimable
+- Small
+- Testable
