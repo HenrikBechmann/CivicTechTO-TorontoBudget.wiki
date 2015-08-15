@@ -23,7 +23,7 @@ Document created by Henrik Bechmann, Sunday July 26, 2015.
     5. budget taxonomy
     6. toronto budget process information portal
     7. front line worker portal as ‘suggestion box’
-    8. bureaucracy hacks
+    8. bureaucracy (culture) hacks
 - [Tasks](#tasks)
 - [Appendix A: BDD stories](#appendix-a-bdd-stories)
 
