@@ -1,5 +1,7 @@
 # Project Focus Options
 
+The current activity for this section is to evaluate scope and impact of each of these, to support the choice of a specific focus to implement. As well as general discussion, we're using [impact mapping](http://impactmapping.org/drawing.php) (Why, Who, How, What) as a structured way to proceed.
+
 1. What can we do for councillors
 2. Community asset utilization
 3. program improvements
