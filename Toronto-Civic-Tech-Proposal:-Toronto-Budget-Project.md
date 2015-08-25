@@ -19,7 +19,7 @@ Document created by Henrik Bechmann, Sunday July 26, 2015.
     1. What can we do for councillors
     2. Community asset utilization
     3. program improvements
-    4. participatory budgeting - ward citizens vote on where capital budget goes
+    4. participatory budgeting
     5. budget taxonomy
     6. toronto budget process information portal
     7. front line worker portal as ‘suggestion box’
@@ -126,7 +126,10 @@ communicating information
 star system to reward
 denmark and netherland have processes to challenge rules that cause undue hardship
 
-### 4. participatory budgeting - ward citizens vote on where capital budget goes
+### 4. participatory budgeting
+
+ward citizens vote on where capital budget goes
+
 next steps read bbto section
 city analyst notes for toronto
 brainstorm on this
