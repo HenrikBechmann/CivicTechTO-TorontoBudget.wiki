@@ -1,4 +1,15 @@
-## Project Focus Options
+# Project Focus Options
+
+    1. What can we do for councillors
+    2. Community asset utilization
+    3. program improvements
+    4. participatory budgeting
+    5. budget taxonomy
+    6. toronto budget process information portal
+    7. front line worker portal as ‘suggestion box’
+    8. bureaucracy (culture) hacks
+    9. illuminate citizen's mandate
+    10. improve budget support services
 
 Guidelines:
 
@@ -11,9 +22,9 @@ Approaches
 
 Brainstorm problems we could solve,
 
-### 1. What can we do for councillors
+## 1. What can we do for councillors
 
-### 2. Community asset utilization
+## 2. Community asset utilization
 map community assets
 commentary on existing assets
 request for new or revised assets
@@ -21,12 +32,12 @@ cycling assets
 communicating information
 (forming alliances)
 
-### 3. program improvements 
+## 3. program improvements 
 (outside budget scope?)
 star system to reward
 denmark and netherland have processes to challenge rules that cause undue hardship
 
-### 4. participatory budgeting
+## 4. participatory budgeting
 
 ward citizens vote on where capital budget goes
 
@@ -34,7 +45,7 @@ next steps read bbto section
 city analyst notes for toronto
 brainstorm on this
 
-### 5. budget taxonomy
+## 5. budget taxonomy
 interactive visualization
 must look professional
 content driven
@@ -72,19 +83,19 @@ encourage use of plain language
 What: 
 connect taxonomy to community access maps?
 
-### 6. toronto budget process information portal
+## 6. toronto budget process information portal
 
-### 7. front line worker portal as ‘suggestion box’
+## 7. front line worker portal as ‘suggestion box’
 
-### 8. bureaucracy hacks
+## 8. bureaucracy hacks
 
 consider cultural comparisons to European models, and look at European hacks, to compare compliance based and value based management approaches
 
-### 9. illuminate citizen's mandate
+## 9. illuminate citizen's mandate
 
 Look at the legal, social, and political mandates that citizens have available to them for participation in the budget process. These include both critical and constructive activities.
 
-### 10. improve budget support services
+## 10. improve budget support services
 
 These could include things like the new SAP accounting system, open budget, and budget analyst resources.
 
