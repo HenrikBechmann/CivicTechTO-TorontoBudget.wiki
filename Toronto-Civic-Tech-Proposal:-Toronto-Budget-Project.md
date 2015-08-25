@@ -11,6 +11,7 @@ Document created by Henrik Bechmann, Sunday July 26, 2015.
 - [Mandate](#mandate)
 - [Status](#status)
 - [Workgroup](#workgroup)
+- [Members](#members)
 - [Design Tools](#design-tools)
 - [Some Relevant Questions](#some-relevant-questions)
 - [Resources](#resources)
@@ -59,7 +60,7 @@ A project focus and plan that clearly articulates the purpose and development pl
 
 People who are committed to this project, assuming sufficient resources are made available (I believe we probably need at least five):
 
-## Members:
+## Members
 
 - Henrik Bechmann
 - Asher Zafar
