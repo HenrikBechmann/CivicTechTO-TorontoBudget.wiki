@@ -64,10 +64,10 @@ Goals generated during Aug 4 workshop session
 
 Restated for discussion purposes, by Henrik, August 6:
 
-In time for the 2017 budget cycle:
+In time for the 2017 (2018?) budget cycle:
 
 - support the right to know by providing public access to operating and capital budgets through natural taxonomy 
-- support assessment of needs support by providing links between high level budget and local assets and resources
+- support assessment of needs support by providing links between high level budget and local assets and resources (belongs with option 2?)
 - support informed debate by making easily accessible budget trends available
 - support value assessment by providing links between high level budget and performance reports
 
