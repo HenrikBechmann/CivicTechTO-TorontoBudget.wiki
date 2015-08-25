@@ -1,15 +1,15 @@
 # Project Focus Options
 
-    1. What can we do for councillors
-    2. Community asset utilization
-    3. program improvements
-    4. participatory budgeting
-    5. budget taxonomy
-    6. toronto budget process information portal
-    7. front line worker portal as ‘suggestion box’
-    8. bureaucracy (culture) hacks
-    9. illuminate citizen's mandate
-    10. improve budget support services
+1. What can we do for councillors
+2. Community asset utilization
+3. program improvements
+4. participatory budgeting
+5. budget taxonomy
+6. toronto budget process information portal
+7. front line worker portal as ‘suggestion box’
+8. bureaucracy (culture) hacks
+9. illuminate citizen's mandate
+10. improve budget support services
 
 Guidelines:
 
