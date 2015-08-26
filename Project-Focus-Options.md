@@ -99,7 +99,7 @@ see [report](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/blob/ma
 - **How:** arguing over the facts won't happen; that will lead to more more productive discussion about policy priorities and save time
 - **What:** a visualization that makes it tangible to people; a resource base to go for common information; common, ubiquitous language
 
-user research, find useful formats for audiences
+user research, find useful formats for audiences; extract meaningful summaries
 
 ## 7. front line worker portal as ‘suggestion box’
 
