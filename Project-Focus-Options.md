@@ -89,7 +89,7 @@ connect taxonomy to community access maps?
 
 The following notes are mainly from discussion on Aug 25, 2015. *[ed: note that most of the discussion was about making budget content accessible to support participation, rather than about budget process information per se]*
 
-*[ed: the discussion seemed to drift naturally toward focus on clarity (such as abstracts and common terminology), and providing contextual (comparative) frameworks which illuminate priorities and meaning. Therefore a fundamental task would be to design a structured, consistent context framework, within which to provide budget information]*
+*[ed: the discussion seemed to drift naturally toward focus on clarity (such as abstracts and common terminology), and providing contextual (comparative) frameworks which illuminate priorities and meaning in relation to value goals. Therefore a fundamental task would be to design a structured, consistent context framework, within which to provide budget information]*
 
 ### General summary of discussion: 
 
