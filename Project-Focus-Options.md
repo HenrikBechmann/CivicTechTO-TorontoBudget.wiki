@@ -87,7 +87,7 @@ connect taxonomy to community access maps?
 
 ## 6. toronto budget process information portal
 
-The following notes are mainly from discussion on Aug 25, 2015
+The following notes are mainly from discussion on Aug 25, 2015. *[ed: note that most of the discussion was about making budget content accessible to support participation, rather than about budget process information per se]*
 
 ### General summary of discussion: 
 
