@@ -92,7 +92,7 @@ connect taxonomy to community access maps?
 - vision
 - evidence-based
 
-see [report](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/blob/master/betterbudgetTO/Review-of-the-Budget-Process-2015.pdf)
+see [report](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/blob/master/betterbudgetTO/Review-of-the-Budget-Process-2015.pdf) by better budget to
 
 ## 7. front line worker portal as ‘suggestion box’
 
