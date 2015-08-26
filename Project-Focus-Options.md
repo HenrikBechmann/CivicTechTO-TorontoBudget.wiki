@@ -89,6 +89,8 @@ connect taxonomy to community access maps?
 
 The following notes are mainly from discussion on Aug 25, 2015. *[ed: note that most of the discussion was about making budget content accessible to support participation, rather than about budget process information per se]*
 
+*[ed: the discussion seemed to drift naturally toward focus on clarity (such as abstracts and common terminology), and providing contextual (comparative) frameworks which illuminate priorities and meaning]*
+
 ### General summary of discussion: 
 
 How can we frame Toronto budget material in a citizen-centric way?
