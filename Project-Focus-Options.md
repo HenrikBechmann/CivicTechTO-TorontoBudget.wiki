@@ -109,6 +109,8 @@ a budget who gets what when and how, being priorities
 
 eg: helsinki visioning exercise
 
+consider using analyst reports; add performance reports for context
+
 ## 7. front line worker portal as ‘suggestion box’
 
 ## 8. bureaucracy hacks
