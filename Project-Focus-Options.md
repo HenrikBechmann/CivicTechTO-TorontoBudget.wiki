@@ -6,8 +6,8 @@ The current activity for this section is to evaluate scope and impact of each of
 2. Community asset utilization
 3. program improvements
 4. participatory budgeting
-5. budget taxonomy
-6. toronto budget process information portal
+5. budget taxonomy &#10003;
+6. toronto budget process information portal &#10003;
 7. front line worker portal as ‘suggestion box’
 8. bureaucracy (culture) hacks
 9. illuminate citizen's mandate
