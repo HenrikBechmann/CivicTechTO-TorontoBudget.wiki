@@ -94,10 +94,10 @@ connect taxonomy to community access maps?
 
 see [report](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/blob/master/betterbudgetTO/Review-of-the-Budget-Process-2015.pdf) by better budget TO
 
-**Why:** Public information to have the same set of transparent facts
-**Who:** Policy people, and civic tech people (realistically), engaged citizens including groups
-**How:** arguing over the facts won't happen; that will lead to more more productive discussion about policy priorities and save time
-**What:** a visualization that makes it tangible to people; a resource base to go for common information; common, ubiquitous language
+- **Why:** Public information to have the same set of transparent facts
+- **Who:** Policy people, and civic tech people (realistically), engaged citizens including groups
+- **How:** arguing over the facts won't happen; that will lead to more more productive discussion about policy priorities and save time
+- **What:** a visualization that makes it tangible to people; a resource base to go for common information; common, ubiquitous language
 
 ## 7. front line worker portal as ‘suggestion box’
 
