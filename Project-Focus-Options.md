@@ -87,35 +87,44 @@ connect taxonomy to community access maps?
 
 ## 6. toronto budget process information portal
 
+The following notes are mainly from discussion on Aug 25, 2015
+
+### General summary of discussion: 
+
+How can we frame Toronto budget material in a citizen-centric way?
+
+If the budget is the way that citizens express their vision of Toronto, then expressing that vision is very difficult if they cannot find or comprehend budget numbers or priorities, especially if those numbers/priorities are hidden inside 80-page PDFs. We'd like to uncover valuable, "hidden" information within the Toronto city budget, format that info in a visual manner to make it easier for citizens to comprehend and extract what's relevant to them, and offer context to further aid in understanding and promote our particular point-of-view / advocacy angle.
+
+### broad topics
+
+from [report](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/blob/master/betterbudgetTO/Review-of-the-Budget-Process-2015.pdf) by better budget TO, four broad topics:
+
 - participation
 - accessibility
 - vision
 - evidence-based
 
-see [report](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/blob/master/betterbudgetTO/Review-of-the-Budget-Process-2015.pdf) by better budget TO
+### Impact mapping summary:
 
 - **Why:** Public information to have the same set of transparent facts
 - **Who:** Policy people, and civic tech people (realistically), engaged citizens including groups
 - **How:** arguing over the facts won't happen; that will lead to more more productive discussion about policy priorities and save time
 - **What:** a visualization that makes it tangible to people; a resource base to go to for common information; common, ubiquitous language
 
-user research, find useful formats for audiences; extract meaningful summaries
+### Design ideas:
 
-vision: evaluate against value based more than compliance based; connect budget line items to vision, and policies
+- user research, find useful formats for audiences; extract meaningful summaries
+- vision: evaluate against value based more than compliance based; connect budget line items to vision, and policies
+- product: recasting information in terms of value to citizen
+- budget presentation: who gets what when and how, being priorities
+- example: helsinki visioning exercise
+- consider using analyst reports as basis for public budget issue summaries; add performance reports for context; aggregation (factual) then curation based on values framework
+- allow user to enter personal tax bill to their distribution of taxes
+- take into account user cultural context of user groups
 
-product being recasting information in terms of value to citizen
+### sample distribution channels 
 
-a budget: who gets what when and how, being priorities
-
-eg: helsinki visioning exercise
-
-consider using analyst reports as basis for public budget issue summaries; add performance reports for context; aggregation (factual) then curation based on values framework
-
-allow user to enter personal tax bill to their distribution of taxes
-
-there is a cultural context to take into account
-
-sample audiences: the globe and mail, broadband institute, city hall
+- the globe and mail, broadband institute, city hall
 
 ## 7. front line worker portal as ‘suggestion box’
 
