@@ -108,8 +108,8 @@ from [report](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/blob/m
 
 - **Why:** Public information to have the same set of transparent facts
 - **Who:** Policy people, and civic tech people (realistically), engaged citizens including groups
-- **How:** arguing over the facts won't happen; that will lead to more more productive discussion about policy priorities and save time
-- **What:** a visualization that makes it tangible to people; a resource base to go to for common information; common, ubiquitous language
+- **How:** Shift discussion toward policy priorities: less arguing over the facts will lead to more more productive discussion about policy priorities and save time
+- **What:** a visualization that makes the budget tangible to people; a resource base to go to for common information; common, ubiquitous language
 
 ### Design ideas:
 
