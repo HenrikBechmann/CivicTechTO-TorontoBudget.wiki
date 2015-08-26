@@ -101,6 +101,10 @@ see [report](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/blob/ma
 
 user research, find useful formats for audiences; extract meaningful summaries
 
+vision: evaluate against value based more than compliance based
+
+eg: helsinki visioning exercise
+
 ## 7. front line worker portal as ‘suggestion box’
 
 ## 8. bureaucracy hacks
