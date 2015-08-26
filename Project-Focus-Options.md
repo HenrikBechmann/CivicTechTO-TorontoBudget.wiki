@@ -105,17 +105,17 @@ vision: evaluate against value based more than compliance based; connect budget 
 
 product being recasting information in terms of value to citizen
 
-a budget who gets what when and how, being priorities
+a budget: who gets what when and how, being priorities
 
 eg: helsinki visioning exercise
 
-consider using analyst reports; add performance reports for context; aggregation (factual) then curation based on values framework
+consider using analyst reports as basis for public budget issue summaries; add performance reports for context; aggregation (factual) then curation based on values framework
 
-enter tax bill for distribution
+allow user to enter personal tax bill to their distribution of taxes
 
 there is a cultural context to take into account
 
-the globe and mail, broadband institute, city hall
+sample audiences: the globe and mail, broadband institute, city hall
 
 ## 7. front line worker portal as ‘suggestion box’
 
