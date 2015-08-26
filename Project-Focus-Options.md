@@ -101,7 +101,11 @@ see [report](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/blob/ma
 
 user research, find useful formats for audiences; extract meaningful summaries
 
-vision: evaluate against value based more than compliance based
+vision: evaluate against value based more than compliance based; connect budget line items to vision, and policies
+
+product being recasting information in terms of value to citizen
+
+a budget who gets what when and how, being priorities
 
 eg: helsinki visioning exercise
 
