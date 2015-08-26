@@ -124,35 +124,27 @@ from [report](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/blob/m
 - citizen mandate section
   - Responsibilities
   - Support Available
-
-
-* TODO Portal Requirements
-** Glossary of terms
-** Scraping from .pdfs to visualization
-** Use Cases w/ stakeholders
-+ citizens
-+ citizen groups
-+ policy folks
-** massive pie chart 
-*** accompanying data and actions made 
-*** media instances
-+ high level stats regarding assets held and services delivered
-
+- glossary of terms
+- dynamic pie chart linked to underlying budget documentations 
+  - accompanying data and actions made 
+  - media instances
+- high level stats regarding public assets and services delivered
 
 ### Sample distribution channels 
 
 - the globe and mail, broadband institute, city hall
 
-### Open questions
-
-Q: What is the deliverable of the portal?
-
-A: data visualization with meaningful context.
-
 ### Technical
 
 What is the metadata schema for the end product?
 
+### To do
+
+- Specify portal requirements
+- develop use cases with stakeholders
+  - citizens
+  - citizen groups
+  -  policy folks
 
 ## 7. front line worker portal as ‘suggestion box’
 
