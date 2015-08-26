@@ -109,7 +109,7 @@ a budget who gets what when and how, being priorities
 
 eg: helsinki visioning exercise
 
-consider using analyst reports; add performance reports for context
+consider using analyst reports; add performance reports for context; aggregation (factual) then curation based on values framework
 
 ## 7. front line worker portal as ‘suggestion box’
 
