@@ -113,6 +113,10 @@ consider using analyst reports; add performance reports for context; aggregation
 
 enter tax bill for distribution
 
+there is a cultural context to take into account
+
+the globe and mail, broadband institute, city hall
+
 ## 7. front line worker portal as ‘suggestion box’
 
 ## 8. bureaucracy hacks
