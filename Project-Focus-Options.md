@@ -95,7 +95,7 @@ How can we frame Toronto budget material in a citizen-centric way?
 
 If the budget is the way that citizens express their vision of Toronto, then expressing that vision is very difficult if they cannot find or comprehend budget numbers or priorities, especially if those numbers/priorities are hidden inside 80-page PDFs. We'd like to uncover valuable, "hidden" information within the Toronto city budget, format that info in a visual manner to make it easier for citizens to comprehend and extract what's relevant to them, and offer context to further aid in understanding and promote our particular point-of-view / advocacy angle.
 
-### broad topics
+### Broad topics
 
 from [report](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/blob/master/betterbudgetTO/Review-of-the-Budget-Process-2015.pdf) by better budget TO, four broad topics:
 
@@ -121,10 +121,38 @@ from [report](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/blob/m
 - consider using analyst reports as basis for public budget issue summaries; add performance reports for context; aggregation (factual) then curation based on values framework
 - allow user to enter personal tax bill to their distribution of taxes
 - take into account user cultural context of user groups
+- citizen mandate section
+  - Responsibilities
+  - Support Available
 
-### sample distribution channels 
+
+* TODO Portal Requirements
+** Glossary of terms
+** Scraping from .pdfs to visualization
+** Use Cases w/ stakeholders
++ citizens
++ citizen groups
++ policy folks
+** massive pie chart 
+*** accompanying data and actions made 
+*** media instances
++ high level stats regarding assets held and services delivered
+
+
+### Sample distribution channels 
 
 - the globe and mail, broadband institute, city hall
+
+### Open questions
+
+Q: What is the deliverable of the portal?
+
+A: data visualization with meaningful context.
+
+### Technical
+
+What is the metadata schema for the end product?
+
 
 ## 7. front line worker portal as ‘suggestion box’
 
