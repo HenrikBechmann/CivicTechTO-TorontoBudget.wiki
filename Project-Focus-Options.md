@@ -134,10 +134,6 @@ from [report](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/blob/m
 
 - the globe and mail, broadband institute, city hall
 
-### Technical
-
-What is the metadata schema for the end product?
-
 ### To do
 
 - Specify portal requirements
