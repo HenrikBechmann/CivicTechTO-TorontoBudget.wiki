@@ -87,6 +87,13 @@ connect taxonomy to community access maps?
 
 ## 6. toronto budget process information portal
 
+- participation
+- accessibility
+- vision
+- evidence-based
+
+see [report](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/blob/master/betterbudgetTO/Review-of-the-Budget-Process-2015.pdf)
+
 ## 7. front line worker portal as ‘suggestion box’
 
 ## 8. bureaucracy hacks
