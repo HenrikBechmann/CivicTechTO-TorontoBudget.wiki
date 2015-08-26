@@ -111,6 +111,8 @@ eg: helsinki visioning exercise
 
 consider using analyst reports; add performance reports for context; aggregation (factual) then curation based on values framework
 
+enter tax bill for distribution
+
 ## 7. front line worker portal as ‘suggestion box’
 
 ## 8. bureaucracy hacks
