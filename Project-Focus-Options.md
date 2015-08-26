@@ -52,7 +52,7 @@ interactive visualization
 must look professional
 content driven
 
-Why: 
+**Why**: 
 (apply SMART - specific, measurable, achievable, relevant, time-bound -- to these - HB:)
 
 Goals generated during Aug 4 workshop session
@@ -71,7 +71,7 @@ In time for the 2017 (2018?) budget cycle:
 - support informed debate by making easily accessible budget trends available
 - support value assessment by providing links between high level budget and performance reports
 
-Who:
+**Who**:
 general public
 concerned citizens
 advocates - ngos
@@ -79,10 +79,10 @@ community groups
 journalists (media)
 city staff
 
-How:
+**How**:
 encourage use of plain language
 
-What: 
+**What**: 
 connect taxonomy to community access maps?
 
 ## 6. toronto budget process information portal
@@ -141,4 +141,3 @@ Look at the legal, social, and political mandates that citizens have available t
 examine fpars system
 
 These could include things like the new SAP accounting system, open budget, and budget analyst resources.
-
