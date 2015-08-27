@@ -37,7 +37,23 @@ Each task will be assigned to one collaborator, who can share the task with othe
 
 Each task should have one or more labels:
 - task label: enhancement, bug, etc.
-- status label: IN PROGRESS, BLOCKED, or QA
+- status label: NOT STARTED, IN PROGRESS, BLOCKED, or QA
 - type label: STORY, SCENARIO, TASK
 
+When a task is done, it is closed. Done means passing QA testing.
+
 ## Structure
+
+STORY and SCENARIO tasks are structured by the Behaviour Driven Development Gherkin language.
+
+STORY: 
+    As a <role>
+    I want/need to <take an action>
+    In order to <achieve a goal>
+
+SCENARIO: (measurable assertions)
+    Given ... 
+    When ...
+    Then ...
+    And ...
+    But ...
