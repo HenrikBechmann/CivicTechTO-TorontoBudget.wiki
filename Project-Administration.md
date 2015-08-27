@@ -1,6 +1,6 @@
 # Methodology
 
-[Scrum methodology](http://scrummethodology.com/)
+See [scrum methodology](http://scrummethodology.com/)
 
 # Roles
 
