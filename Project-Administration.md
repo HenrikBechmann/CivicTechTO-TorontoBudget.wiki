@@ -23,3 +23,21 @@ Each Tuesday meeting will begin with a "standup", no more than 15 minutes, where
 Subsequent meeting time will consist of discussion of issues, or collaborative worktime.
 
 # Tasks
+
+## Classification
+
+Tasks will be tracked in the github project [issue tracker](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/issues).
+
+Each task will be assigned to one milestone:
+- Project selection 2015
+- BACKLOG - tasks not assigned to any other milestone
+- Sprint milestone - sprints are numbered, beginning with sprint 0 for project planning and organization, and are strictly time-limited. Any unfinished tasks are relegated to the backlog or forwarded to the next sprint.
+
+Each task will be assigned to one collaborator, who can share the task with other collaborators (keep track of this in task description or comments). The assignee is responsible for maintaining forward motion for the task. Tasks can be re-assigned for QA, so the original assignee should be recorded in the description.
+
+Each task should have one or more labels:
+- task label: enhancement, bug, etc.
+- status label: IN PROGRESS, BLOCKED, or QA
+- type label: STORY, SCENARIO, TASK
+
+## Structure
