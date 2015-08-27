@@ -37,8 +37,10 @@ Each task will be assigned to one collaborator, who can share the task with othe
 
 Each task should have one or more labels:
 - task label: enhancement, bug, etc.
-- status label: NOT STARTED, IN PROGRESS, BLOCKED, or QA
-- type label: STORY, SCENARIO, TASK
+- Status label: NOT STARTED, IN PROGRESS, BLOCKED, or QA
+- Type label: STORY, SCENARIO, TASK
+
+Stories and Scenarios are product features; Tasks are supporting infrastructure tasks
 
 When a task is done, it is closed. Done means passing QA testing.
 
