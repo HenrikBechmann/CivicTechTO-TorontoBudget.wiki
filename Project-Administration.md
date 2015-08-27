@@ -4,7 +4,9 @@ See [scrum methodology](http://scrummethodology.com/)
 
 # Roles
 
-- Product owner: (to be determined) *person with vision, authority, and availability. The Product Owner is responsible for continuously communicating the vision and priorities to the development team*
+Roles can be shared.
+
+- Product owner: (to be determined) *person(s) with vision, authority, and availability. The Product Owner is responsible for continuously communicating the vision and priorities to the development team*
 
 - Scrum master: Henrik Bechmann *The Scrum Master acts as a facilitator for the Product Owner and the team. The Scrum Master does not manage the team. The Scrum Master works to remove any impediments that are obstructing the team from achieving its sprint goals.*
 
