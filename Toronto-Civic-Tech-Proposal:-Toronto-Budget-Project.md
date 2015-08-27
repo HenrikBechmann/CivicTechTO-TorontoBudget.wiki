@@ -65,6 +65,9 @@ People who are committed to this project, assuming sufficient resources are made
 - Henrik Bechmann
 - Asher Zafar
 - Matthew Gray
+- Curtis McCord
+- Ryan Bigge
+- Andrew Do
 
 ## Design Tools
 
