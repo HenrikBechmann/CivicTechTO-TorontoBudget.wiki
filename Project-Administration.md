@@ -1,0 +1,23 @@
+# Methodology
+
+[Scrum methodology](http://scrummethodology.com/)
+
+# Roles
+
+- Product owner: *person with vision, authority, and availability. The Product Owner is responsible for continuously communicating the vision and priorities to the development team*
+
+- Scrum master: Henrik Bechmann *The Scrum Master acts as a facilitator for the Product Owner and the team. The Scrum Master does not manage the team. The Scrum Master works to remove any impediments that are obstructing the team from achieving its sprint goals.*
+
+- Team: (roles to be determined) *The development team is responsible for self organizing to complete work. A Scrum development team contains about seven fully dedicated members (officially 3-9), ideally in one team room protected from outside distractions. For software projects, a typical team includes a mix of software engineers, architects, programmers, analysts, QA experts, testers, and UI designer*
+
+# Sprints
+
+- Sprints: scope of work that can be accomplished in a relatively brief period (about 10 days of work - about two months elapsed time in this environment - length of each sprint determined by team). *Each sprint, the team is responsible for determining how it will accomplish the work to be completed. The team has autonomy and responsibility to meet the goals of the sprint.*
+
+# Meetings
+
+Each Tuesday meeting will begin with a "standup", no more than 15 minutes, where everyone states what they've done, what their blockers are, what they're planning, and what they need.
+
+Subsequent meeting time will consist of discussion of issues, or collaborative worktime.
+
+# Tasks
