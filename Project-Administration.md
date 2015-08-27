@@ -47,11 +47,13 @@ When a task is done, it is closed. Done means passing QA testing.
 STORY and SCENARIO tasks are structured by the Behaviour Driven Development Gherkin language.
 
 STORY: 
+
     As a <role>
     I want/need to <take an action>
     In order to <achieve a goal>
 
 SCENARIO: (measurable assertions)
+
     Given ... 
     When ...
     Then ...
