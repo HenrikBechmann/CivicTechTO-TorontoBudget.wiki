@@ -37,8 +37,8 @@ some framework items can be inherited from higher level items
 - authorities (in legislation, policies, and procedures)
 - constraints (compliance requirements)
 - risks
-- priorities (internal)
-- issues (analyst notes)
+- priorities (internal).
+- issues (analyst notes).
 
 - *sources*
 - *see also*
