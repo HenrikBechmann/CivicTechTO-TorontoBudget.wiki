@@ -39,6 +39,7 @@ some framework items can be inherited from higher level items
 - risks
 - priorities (internal)
 - issues (analyst notes)
+
 - *sources*
 - *see also*
 - *contacts*
