@@ -1,4 +1,4 @@
-Purpose
+# Purpose
 
 This is an exploratory conceptual prototype - August 29, 2015 - Henrik Bechmann
 
@@ -8,7 +8,7 @@ Finding: the ramifications are big, and imply a fairly massive crowdsourcing adm
 
 # Key Abstraction: Program Budget Item
 
-Purpose: articulate a standard approach to budget item presentation in the civictech alternate budget portal
+A standard approach to budget item presentation in the civictech alternate budget portal
 
 A budget program item can be at any level of budgeting; budget items are nested drill down item
 Budget Presentation Guidelines
