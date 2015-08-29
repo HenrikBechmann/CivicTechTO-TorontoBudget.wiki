@@ -39,7 +39,6 @@ some framework items can be inherited from higher level items
 - risks
 - priorities (internal)
 - issues (analyst notes)
-
 - *sources*
 - *see also*
 - *contacts*
@@ -49,7 +48,6 @@ some framework items can be inherited from higher level items
 - components (detailed line items)
 - containers (roll-up line item)
 - time series (annual)
-
 - *sources*
 - *see also*
 - *contacts*
@@ -64,7 +62,6 @@ some framework items can be inherited from higher level items
 - constituent access
 - maps
 - activities
-
 - *sources*
 - *see also*
 - *contacts*
@@ -75,7 +72,6 @@ some framework items can be inherited from higher level items
 - commentary (civictech)
 - opinion (arguments)
 - discussion (public)
-
 - *sources*
 - *see also*
 - *contacts*
