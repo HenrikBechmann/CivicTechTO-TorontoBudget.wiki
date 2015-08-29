@@ -30,7 +30,13 @@ The framework categories are intended to be stated in natural language more than
 
 some framework items can be inherited from higher level items
 
-## planning
+## Standard sections
+- planning
+- finances
+- operations
+- feedback
+
+### planning
 - value proposition (explicit or inferred)
 - mandate (explicit or inferred)
 - history
@@ -44,7 +50,7 @@ some framework items can be inherited from higher level items
 - *contacts*
 - *comparisons*
 
-## finance
+### finances
 - components (detailed line items)
 - containers (roll-up line item)
 - time series (annual)
@@ -53,7 +59,7 @@ some framework items can be inherited from higher level items
 - *contacts*
 - *comparisons*
 
-## operations
+### operations
 - oversight management
 - internal services
 - staff (hr)
@@ -67,7 +73,7 @@ some framework items can be inherited from higher level items
 - *contacts*
 - *comparisons*
 
-## feedback
+### feedback
 - reports (presented to committees)
 - commentary (civictech)
 - opinion (arguments)
