@@ -30,7 +30,7 @@ The idea is to apply a consistent framework to presentation of budget items at b
 
 The framework categories are intended to be stated in natural language more than management science, hence minimal
 
-some framework items can be inherited from higher level items
+some framework items could be inherited from higher level items
 
 ## Standard sections
 - planning
