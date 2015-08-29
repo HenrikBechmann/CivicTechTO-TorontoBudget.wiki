@@ -13,6 +13,8 @@ Purpose: articulate a standard approach to budget item presentation in the civic
 A budget program item can be at any level of budgeting; budget items are nested drill down item
 Budget Presentation Guidelines
 
+# Presentation Guidelines
+
 These ideas arose from a civictech toronto budget workgroup Tuesday August 25, 2015, to minimize barriers to citizen engagement
 
 - clarity:  abstractions, common terminology, visualizations
