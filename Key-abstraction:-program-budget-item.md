@@ -41,6 +41,7 @@ some framework items could be inherited from higher level items
 ### planning
 - value proposition (explicit or inferred)
 - mandate (explicit or inferred)
+- domain (scope)
 - history
 - authorities (in legislation, policies, and procedures)
 - constraints (compliance requirements)
