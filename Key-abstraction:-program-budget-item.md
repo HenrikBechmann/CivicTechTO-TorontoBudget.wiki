@@ -19,6 +19,7 @@ These ideas arose from a civictech toronto budget workgroup Tuesday August 25, 2
 
 - clarity:  abstractions, common terminology, visualizations
 - consistency: information about all budget items are presented with common structure and terminology
+- currency: information kept up to date
 - context: comparisons to provide insight into priorities and meaning in relation to ‘value’ goals
 - culture: connecting offerings to user interests
 
