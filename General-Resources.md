@@ -15,6 +15,9 @@ Highlights:
 
 ----
 
+September 3, 2015, posted by Henrik
+
 The City's new FPARS(https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/tree/master/fpars) (Financial Planning Analysis and Reporting System) system has a Public Budget Formulation Tool (PBF) which was apparently rolled out in 2013. This deserves investigation as an input source.
 
 ----
+
