@@ -5,6 +5,7 @@ This page is intended to hold references to articles, research reports, website 
 Hartford Connecticut uses [Balancing Act](http://abalancingact.com/) for budget input
 
 [Open North](http://www.opennorth.ca/) has created a budgeting tool for municipalities called [Citizen Budget](http://www.citizenbudget.com/)
+
 ----
 September 9, 2015, posted by Henrik
 
