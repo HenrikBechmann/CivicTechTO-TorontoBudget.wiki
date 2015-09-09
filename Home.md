@@ -9,6 +9,7 @@ This wiki is a repository of planning documents for the project.
 - [Project Administration](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Administration)
 - [Key Abstractions](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Key-abstractions)
     - [program budget item](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/key-abstraction:-program-budget-item)
-- [General Resources](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/General-Resources)
-- [Visualizations](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Visualizations)
-- [Third Party Tool Integration](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Third-Party-Tool-Integration)
+- Resources
+    - [General Resources](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/General-Resources)
+    - [Visualizations](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Visualizations)
+    - [Third Party Tool Integration](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Third-Party-Tool-Integration)
