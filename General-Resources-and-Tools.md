@@ -1,6 +1,11 @@
 This page is intended to hold references to articles, research reports, website resources etc. that could be used as general references in the design or build process.
 
 ----
+
+Hartford Connecticut uses [Balancing Act](http://abalancingact.com/) for budget input
+
+[Open North](http://www.opennorth.ca/) has created a budgeting tool for municipalities called [Citizen Budget](http://www.citizenbudget.com/)
+----
 September 9, 2015, posted by Henrik
 
 Asher points out that the [R Language](https://en.wikipedia.org/wiki/R_(programming_language)) supports visualizations of statistical data
