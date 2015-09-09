@@ -7,7 +7,7 @@ Hartford Connecticut uses [Balancing Act](http://abalancingact.com/) for budget 
 
 [Open North](http://www.opennorth.ca/) has created a budgeting tool for municipalities called [Citizen Budget](http://www.citizenbudget.com/)
 
-Asher points out that the [R Language](https://en.wikipedia.org/wiki/R_(programming_language)) supports visualizations of statistical data
+Asher points out that the [R Language](https://en.wikipedia.org/wiki/R_(programming_language)) supports visualizations of statistical data, including this [gallery](http://rcharts.io/gallery/)
 
 ----
 September 3, 2015, posted by Henrik
