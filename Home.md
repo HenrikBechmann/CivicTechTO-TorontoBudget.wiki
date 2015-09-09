@@ -5,7 +5,7 @@ _The mission of this project is to provide a concrete assist to the Toronto Budg
 This wiki is a repository of planning documents for the project.
 
 - [Toronto Civic Tech Proposal: Toronto Budget Project](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Toronto-Civic-Tech-Proposal:-Toronto-Budget-Project), maintained by Henrik
-- [Project Focus Options](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Focus-Options)
+    - [Project Focus Options](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Focus-Options)
 - [Project Administration](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Administration)
 - [Key Abstractions](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Key-abstractions)
     - [program budget item](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/key-abstraction:-program-budget-item)
