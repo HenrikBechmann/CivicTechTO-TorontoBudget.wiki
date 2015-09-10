@@ -1,6 +1,7 @@
 ## Format
 
 ### Product
+* Description
 * Benefits
 * Experience
 * Features
