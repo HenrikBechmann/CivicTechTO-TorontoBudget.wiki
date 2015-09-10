@@ -4,6 +4,8 @@ This is an exploratory conceptual prototype - August 29, 2015 - Henrik Bechmann
 
 The idea is to explore the ramifications of the budget presentation guidelines below
 
+Note: there has been a bias toward operating budgets thus far, although in many if not most cases capital budgets hold greater interest for a lot of neighbourhood groups
+
 Finding: the ramifications are big, and imply a fairly massive crowdsourcing administrative effort to implement
 
 # Key Abstraction: Program Budget Item
