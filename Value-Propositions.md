@@ -1,7 +1,7 @@
 Value Propositions are statements of 
-* Relevancy
-* Quantified value
-* Differentiation
+* Relevancy (solves problems or improves situation)
+* Quantified value (specific benefits)
+* Differentiation (why alternatives are less compelling)
 
 which compel the consumer to use the product
 
