@@ -2,6 +2,7 @@ Value Propositions are statements of
 * Relevancy
 * Quantified value
 * Differentiation
+
 which compel the consumer to use the product
 
 ## Format
