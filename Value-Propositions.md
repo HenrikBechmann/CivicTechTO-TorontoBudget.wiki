@@ -10,4 +10,4 @@
 * Wants
 * Fears
 * Needs
-* Substitutions
+* Substitutes
