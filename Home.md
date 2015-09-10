@@ -5,7 +5,9 @@ _The mission of this project is to provide a concrete assist to the Toronto Budg
 This wiki is a repository of planning documents for the project.
 
 - [Toronto Civic Tech Proposal: Toronto Budget Project](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Toronto-Civic-Tech-Proposal:-Toronto-Budget-Project), maintained by Henrik
+    - [Strategic Planning](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Planning)
     - [Project Focus Options](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Focus-Options)
+    - [Value Propositions](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Value-Propositions)
 - [Project Administration](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Administration)
 - [Key Abstractions](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Key-abstractions)
     - [program budget item](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/key-abstraction:-program-budget-item)
@@ -13,4 +15,3 @@ This wiki is a repository of planning documents for the project.
     - [General Resources](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/General-Resources)
     - [Visualizations](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Visualizations)
     - [Third Party Tool Integration](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Third-Party-Tool-Integration)
-- [Value Propositions](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Value-Propositions)
