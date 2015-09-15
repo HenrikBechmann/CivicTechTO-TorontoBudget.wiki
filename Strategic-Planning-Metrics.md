@@ -32,7 +32,7 @@ Capital budget items may be of more interest for local issues, but the fpars cap
 
 Pick a department to focus on?
 
-## Participation: consultation and decision making
+## Participation: consultation vs decision making
 
 The experimental participation project; regional councils?; central consultation; local consultation. The better budget to recommendations
 
