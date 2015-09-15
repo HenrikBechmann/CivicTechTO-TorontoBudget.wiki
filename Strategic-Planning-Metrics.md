@@ -36,6 +36,8 @@ Pick a department to focus on?
 
 The experimental participation project; regional councils?; central consultation; local consultation. The better budget to recommendations
 
+## User Benefit vs City (staff) Benefit
+
 ## Data availability
 
 Open Data; Budget Pages; FPARS; SAP PBF (see below)
