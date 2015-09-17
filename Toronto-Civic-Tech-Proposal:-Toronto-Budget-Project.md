@@ -54,6 +54,7 @@ As pointed out in the [BetterBudgetTo](http://www.google.com/url?q=http%3A%2F%2F
 I believe this project requires two things to move forward:
 
 A workgroup, consisting of knowledgeable and motivated individuals who can collectively represent the interests of the budget stakeholders, and who collectively can marshal sufficient resources to achieve a concrete result. These are the people who would self-organize into a production team.
+
 A project focus and plan that clearly articulates the purpose and development plans for the project
 
 ## Workgroup
