@@ -1,6 +1,9 @@
 Sept 20, 2015
 
-*This is a proposal, built on what has gone before, to invite active debate on the outlines of a development project for the year. The idea would be to implement the components based on priorities to be established, possibly over a number of years. This would in turn select priorities for the current year.*
+*This is a proposal, built on what has gone before, to invite active debate on the outlines of a development project for the year. The idea would be to implement the components based on priorities to be established, possibly over a number of years. This would in turn identify priorities for the current year.*
+
+*For latest product decision matrix see [google spreadsheet](https://docs.google.com/spreadsheets/d/1H8Jk770V8UsfbhaySU-c1yl1DKrPnKW45awjuH5RA18/edit?usp=sharing)*
+
 
 # Contents
 
@@ -13,8 +16,17 @@ Sept 20, 2015
   * [Budget Assembler](#budget-assembler)
   * [Budget Events](#budget-events)
   * [Budget News](#budget-news)
+  * [City Worker Portal](#city-worker-portal)
 
 # Strategic Partners
+
+Several priority partners for our project have (in principle) been identified:
+* CSOs including NGOs, trade unions, faith-based organizations, indigenous peoples movements, foundations and many others
+* Neighbourhood organizations
+* City frontline workers
+* Individual citizens
+
+Of these, the CSO's would presumably have the greatest ability to provide specific feedback to the project, and the greatest leverage to use the resulting resources in their budget engagement efforts. Therefore CSO's would make the most effective partners for our project (through the user team) in the short run.
 
 # Product Components
 
@@ -33,3 +45,5 @@ The CivicTech budget workgroup would produce a Toronto Budget portal with the fo
 ## Budget Events
 
 ## Budget News
+
+## City Worker Portal
