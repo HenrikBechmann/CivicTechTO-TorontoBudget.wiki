@@ -17,6 +17,7 @@ Sept 20, 2015
   * [Budget Events](#budget-events)
   * [Budget News](#budget-news)
   * [City Worker Portal](#city-worker-portal)
+* [Product Priorities](#product-priorities)
 
 # Strategic Partners
 
@@ -37,6 +38,8 @@ The CivicTech budget workgroup would produce a Toronto Budget portal with the fo
 The Citizen's Mandate section of the portal would advance legal, social, political, economic and moral arguments and references in favour of citizen involvement in the budget process.
 
 ## Budget Explorer
+
+The Budget Explorer section of the portal would be the most innovative section.
 
 ## Budget Connector
 
