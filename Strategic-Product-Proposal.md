@@ -18,7 +18,7 @@ Sept 20, 2015
 
 # Product Components
 
-The CivicTech budget workgroup would produce a Toronto Budget portal with the following components.
+The CivicTech budget workgroup would produce a Toronto Budget portal with the following components (implemented over time).
 
 ## Citizen's Mandate
 
