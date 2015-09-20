@@ -56,6 +56,8 @@ All Standard Budget Units would be dynamically updated by fresh data feeds from 
 
 In addition, the Explorer would support Standard Staffing Budget Units (FTE's), and Standard Costing Units (from Financial Statements, in particular Expenses by Object), in formats compatible with the Standard Budget Units.
 
+Groupings should be based on natural, meaningful, taxonomies.
+
 ## Budget Connector
 
 The Budget Connector section would provide organized access to social media resources, directed to tags that relate to the Toronto Budget.
