@@ -7,6 +7,7 @@ This wiki is a repository of planning documents for the project.
 - [Toronto Civic Tech Proposal: Toronto Budget Project](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Toronto-Civic-Tech-Proposal:-Toronto-Budget-Project), maintained by Henrik
     - [Strategic Planning](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Planning)
     - [Strategic Planning Metrics](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Planning-Metrics)
+    - [Strategic Product Proposal](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Product-Proposal)
     - [Project Focus Options](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Focus-Options)
     - [Value Propositions](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Value-Propositions)
 - [Project Administration](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Administration)
