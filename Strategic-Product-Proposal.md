@@ -1,4 +1,4 @@
-Sept 20, 2015
+Sept 20, 2015, *by Henrik Bechmann*
 
 *This is a proposal, built on what has gone before, to invite active debate on the outlines of a development project for the year. The idea would be to implement the components based on priorities to be established, possibly over a number of years. This would naturally identify priorities for the current year.*
 
@@ -39,7 +39,17 @@ The Citizen's Mandate section of the portal would advance legal, social, politic
 
 ## Budget Explorer
 
-The Budget Explorer section of the portal would be the most innovative section.
+The Budget Explorer section of the portal would be the most innovative section. The Strategic Planning process has determined that the most effective tools for understanding the Toronto budget are *context* and *data visualization*.
+
+Context includes:
+* proportion (to related items)
+* timelines
+* drill-down
+* comparisons
+
+The concept here would be to design a Standard Budget Unit object (based on any arbitrary budget line item at any level), which would have the ability to present itself in context of its proportion to related items, its timelines, and with drill-down capability, taking full advantage of (standard) data visualization.
+
+Arbitrary Standard Budget Units (2 or more) would be able to be placed side by side by the user, and automatically generate visualized comparisons. These comparisons would be able to be named and saved by registered users.
 
 ## Budget Connector
 
