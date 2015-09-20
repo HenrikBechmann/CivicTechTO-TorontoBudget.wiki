@@ -21,7 +21,7 @@ Sept 20, 2015
 # Strategic Partners
 
 Several priority partners for our project have (in principle) been identified:
-* CSOs including NGOs, trade unions, faith-based organizations, indigenous peoples movements, foundations and many others
+* CSOs (Civil Society Organizations) including NGOs, trade unions, faith-based organizations, indigenous peoples movements, foundations and many others
 * Neighbourhood organizations
 * City frontline workers
 * Individual citizens
@@ -33,6 +33,8 @@ Of these, the CSO's would presumably have the greatest ability to provide specif
 The CivicTech budget workgroup would produce a Toronto Budget portal with the following components (implemented over time).
 
 ## Citizen's Mandate
+
+The Citizen's Mandate section of the portal would advance legal, social, political, economic and moral arguments and references in favour of citizen involvement in the budget process.
 
 ## Budget Explorer
 
@@ -47,3 +49,5 @@ The CivicTech budget workgroup would produce a Toronto Budget portal with the fo
 ## Budget News
 
 ## City Worker Portal
+
+# Product Priorities
