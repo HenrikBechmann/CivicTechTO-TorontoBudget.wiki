@@ -1,8 +1,8 @@
 Sept 20, 2015
 
-*This is a proposal, built on what has gone before, to invite active debate on the outlines of a development project for the year. The idea would be to implement the components based on priorities to be established, possibly over a number of years. This would in turn identify priorities for the current year.*
+*This is a proposal, built on what has gone before, to invite active debate on the outlines of a development project for the year. The idea would be to implement the components based on priorities to be established, possibly over a number of years. This would naturally identify priorities for the current year.*
 
-*For latest product decision matrix see [google spreadsheet](https://docs.google.com/spreadsheets/d/1H8Jk770V8UsfbhaySU-c1yl1DKrPnKW45awjuH5RA18/edit?usp=sharing)*
+*For latest product decision matrix see [google spreadsheet](https://docs.google.com/spreadsheets/d/1H8Jk770V8UsfbhaySU-c1yl1DKrPnKW45awjuH5RA18/edit?usp=sharing). For other direct references see [Strategic Planning Metrics](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Planning-Metrics), [Project Focus Options](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Focus-Options), and [Key abstraction: program budget item](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/key-abstraction:-program-budget-item).*
 
 
 # Contents
