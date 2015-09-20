@@ -66,7 +66,7 @@ Budget resources would provide organized access to government and non-government
 
 ## Budget Assembler
 
-This section would be for registered users, and would provide a facility to reference objects from the portal organized to support the development of the user's arguments on the budget. For example references to named Budget Explorer configurations could be stored here.
+This section would be for registered users, and would provide a facility to reference objects from the civictech Toronto Budget Portal organized to support the development of the user's arguments on the budget. For example references to named Budget Explorer configurations could be stored here.
 
 ## Budget Events
 
