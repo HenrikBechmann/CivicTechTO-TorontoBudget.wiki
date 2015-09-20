@@ -16,6 +16,7 @@ Sept 20, 2015, *by Henrik Bechmann*
   * [Budget Assembler](#budget-assembler)
   * [Budget Events](#budget-events)
   * [Budget News](#budget-news)
+  * [Budget Sandbox](#budget-sandbox)
   * [City Worker Portal](#city-worker-portal)
 * [Product Priorities](#product-priorities)
 
@@ -47,9 +48,9 @@ Context includes:
 * drill-down
 * comparisons
 
-The concept here would be to design a Standard Budget Unit object (based on any arbitrary budget line item at any level), which would have the ability to present itself in context of its proportion to related items, its timelines, and with drill-down capability, taking full advantage of (standard) data visualization.
+The concept here would be to design a Standard Budget Unit object (centered on any arbitrary budget line item at any level), which would have the ability to present itself in context of its proportion to related items, its timelines, and with drill-down capability, taking full advantage of (standard) data visualization.
 
-Arbitrary Standard Budget Units (2 or more) would be able to be placed side by side by the user, and automatically generate visualized comparisons. These comparisons would be able to be named and saved by registered users.
+Arbitrary Standard Budget Units (2 or more) would be able to be dynamically placed side by side by the user, and automatically generate visualized comparisons. These comparisons would be able to be named and saved by registered users.
 
 All Standard Budget Units would be dynamically updated by fresh data feeds from the Toronto Open Data portal.
 
@@ -57,14 +58,32 @@ In addition, the Explorer would support Standard Staffing Budget Units (FTE's), 
 
 ## Budget Connector
 
+The Budget Connector section would provide organized access to social media resources, directed to tags that relate to the Toronto Budget.
+
 ## Budget Resources
+
+Budget resources would provide organized access to government and non-government resources that support or explain Toronto budget items. These would include http://tabstoronto.com.
 
 ## Budget Assembler
 
+This section would be for registered users, and would provide a facility to reference objects from the portal organized to support the development of the user's arguments on the budget. For example references to named Budget Explorer configurations could be stored here.
+
 ## Budget Events
+
+This section would provide organized access to information on the budget decision process, including council committee events, council events, special budget events, participatory budget events, etc. Organized by timeline and topic.
 
 ## Budget News
 
+Budget News would provide moderated information and commentary about the budget process, and issues of particular interest such as Gardener East and Sheppard Subway.
+
+## Budget Sandbox
+
+The Budget Sandbox would provide educational and experimental tools such as http://www.citizenbudget.com by http://www.opennorth.ca/
+
 ## City Worker Portal
 
+This portal would be a civictech.ca act of defiance (unless a collaborative arrangement could be worked out with the City), to provide a platform for frontline city workers (currently shut out of the budget process) to have a voice for their invaluable insights into the budget process.
+
 # Product Priorities
+
+*[to be determined]*
