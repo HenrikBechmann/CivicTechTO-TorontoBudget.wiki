@@ -51,6 +51,10 @@ The concept here would be to design a Standard Budget Unit object (based on any 
 
 Arbitrary Standard Budget Units (2 or more) would be able to be placed side by side by the user, and automatically generate visualized comparisons. These comparisons would be able to be named and saved by registered users.
 
+All Standard Budget Units would be dynamically updated by fresh data feeds from the Toronto Open Data portal.
+
+In addition, the Explorer would support Standard Staffing Budget Units (FTE's), and Standard Costing Units (from Financial Statements, in particular Expenses by Object), in formats compatible with the Standard Budget Units.
+
 ## Budget Connector
 
 ## Budget Resources
