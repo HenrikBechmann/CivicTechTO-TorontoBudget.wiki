@@ -18,6 +18,8 @@ Sept 20, 2015, *by Henrik Bechmann*
   * [Budget News](#budget-news)
   * [Budget Sandbox](#budget-sandbox)
   * [City Worker Portal](#city-worker-portal)
+  * [Participatory Budgets](#participatory-budgets)
+  * [Public Asset Maps](#public-asset-maps)
 * [Product Priorities](#product-priorities)
 
 # Strategic Partners
@@ -85,6 +87,15 @@ The Budget Sandbox would provide educational and experimental tools such as http
 ## City Worker Portal
 
 This portal would be a civictech.ca act of defiance (unless a collaborative arrangement could be worked out with the City), to provide a platform for frontline city workers (currently shut out of the budget process) to have a voice for their invaluable insights into the budget process.
+
+## Participatory Budgets
+
+A well organized portal into the pilot Toronto [Participatory Budgets](http://www1.toronto.ca/wps/portal/contentonly?vgnextoid=a2386eabb565c410VgnVCM10000071d60f89RCRD)
+
+
+## Public Asset Maps
+
+This would likely be a separate collaborative project owing to its size and complexity. The idea would be to map city assets, and link those to specific budget (operating and capital) items. Possibly extend to include Provincial and Federal assets as well, to see the full extent of public assets available to the citizens of Toronto.
 
 # Product Priorities
 
