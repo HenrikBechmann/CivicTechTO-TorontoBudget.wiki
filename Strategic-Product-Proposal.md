@@ -35,6 +35,8 @@ Of these, the CSO's would presumably have the greatest ability to provide specif
 
 # Website Portal
 
+*Mobile first.*
+
 * Platform
 * Technology stack
 * Content Management System (CMS)
