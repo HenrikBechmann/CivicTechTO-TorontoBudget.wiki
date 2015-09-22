@@ -33,6 +33,14 @@ Several priority partners for our project have (in principle) been identified:
 
 Of these, the CSO's would presumably have the greatest ability to provide specific feedback to the project, and the greatest leverage to use the resulting resources in their budget engagement efforts. Therefore CSO's would make the most effective partners for our project (through the user team) in the short run.
 
+Examples of CSOs:
+* [Toronto Region Board of Trade](https://www.bot.com/)
+* Toronto area unions, like [cupe local 79](http://www.cupelocal79.org/)
+* [Toronto Environmental Alliance](http://www.torontoenvironment.org/)
+* [Park People](http://www.parkpeople.ca/)
+* [Civic Action](http://civicaction.ca/)
+* [Social Planning Toronto](http://www.socialplanningtoronto.org/)
+
 # Website Portal
 
 *Mobile first.*
