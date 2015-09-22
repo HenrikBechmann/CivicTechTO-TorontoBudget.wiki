@@ -40,6 +40,7 @@ Examples of CSOs:
 * [Park People](http://www.parkpeople.ca/)
 * [Civic Action](http://civicaction.ca/)
 * [Social Planning Toronto](http://www.socialplanningtoronto.org/)
+* ...
 
 # Website Portal
 
