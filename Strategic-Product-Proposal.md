@@ -8,18 +8,19 @@ Sept 20, 2015, *by Henrik Bechmann*
 # Contents
 
 * [Strategic Partners](#strategic-partners)
+* [Website Portal](#website-portal)
 * [Product Components](#product-components)
-  * [Citizen's Mandate](#citizens-mandate)
-  * [Budget Explorer](#budget-explorer)
-  * [Budget Connector](#budget-connector)
-  * [Budget Resources](#budget-resources)
-  * [Budget Assembler](#budget-assembler)
-  * [Budget Events](#budget-events)
-  * [Budget News](#budget-news)
-  * [Budget Sandbox](#budget-sandbox)
-  * [City Worker Portal](#city-worker-portal)
-  * [Participatory Budgets](#participatory-budgets)
-  * [Public Asset Maps](#public-asset-maps)
+  * [Citizen's Mandate](#citizens-mandate) (CMS)
+  * [Budget Explorer](#budget-explorer) (Custom)
+  * [Budget Connector](#budget-connector) (CMS)
+  * [Budget Resources](#budget-resources) (CMS)
+  * [Budget Assembler](#budget-assembler) (Custom?)
+  * [Budget Events](#budget-events) (CMS)
+  * [Budget News](#budget-news) (CMS)
+  * [Budget Sandbox](#budget-sandbox) (Mashup)
+  * [City Worker Portal](#city-worker-portal) (CMS)
+  * [Participatory Budgets](#participatory-budgets) (CMS)
+  * [Public Asset Maps](#public-asset-maps) (Research Project(
 * [Product Priorities](#product-priorities)
 
 # Strategic Partners
@@ -31,6 +32,13 @@ Several priority partners for our project have (in principle) been identified:
 * Individual citizens
 
 Of these, the CSO's would presumably have the greatest ability to provide specific feedback to the project, and the greatest leverage to use the resulting resources in their budget engagement efforts. Therefore CSO's would make the most effective partners for our project (through the user team) in the short run.
+
+# Website Portal
+
+* Platform
+* Technology stack
+* Content Management System (CMS)
+* Custom software integration
 
 # Product Components
 
