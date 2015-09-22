@@ -8,10 +8,10 @@ Sept 20, 2015, *by Henrik Bechmann*
 # Contents
 
 * [Strategic Partners](#strategic-partners)
-* [Website Portal](#website-portal)
+* \*[Website Portal](#website-portal)
 * [Product Components](#product-components)
   * [Citizen's Mandate](#citizens-mandate) (CMS)
-  * [Budget Explorer](#budget-explorer) (Custom)
+  * \*[Budget Explorer](#budget-explorer) (Custom)
   * [Budget Connector](#budget-connector) (CMS)
   * [Budget Resources](#budget-resources) (CMS)
   * [Budget Assembler](#budget-assembler) (Custom?)
