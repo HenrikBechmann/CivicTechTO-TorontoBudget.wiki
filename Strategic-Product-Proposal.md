@@ -20,7 +20,7 @@ Sept 20, 2015, *by Henrik Bechmann*
   * [Budget Sandbox](#budget-sandbox) (Mashup)
   * [City Worker Portal](#city-worker-portal) (CMS)
   * [Participatory Budgets](#participatory-budgets) (CMS)
-  * [Public Asset Maps](#public-asset-maps) (Research Project(
+  * [Public Asset Maps](#public-asset-maps) (Research Project)
 * [Product Priorities](#product-priorities)
 
 # Strategic Partners
