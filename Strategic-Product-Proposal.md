@@ -28,7 +28,7 @@ notification systems
 * [Product Components](#product-components)
   * [Citizen's Mandate](#citizens-mandate) (CMS)
   * [Messaging System](#messaging-system) (Custom)
-  * [Budget Explorer](#budget-explorer) (Custom) &#10003;
+  * [Budget Explorer](#budget-explorer) (Custom)
   * [Budget Connector](#budget-connector) (CMS)
   * [Budget Resources](#budget-resources) (CMS)
   * [Budget Assembler](#budget-assembler) (Custom?)
