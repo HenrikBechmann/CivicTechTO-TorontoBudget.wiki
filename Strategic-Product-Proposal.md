@@ -27,6 +27,7 @@ notification systems
 * [Website Portal](#website-portal) &#10003;
 * [Product Components](#product-components)
   * [Citizen's Mandate](#citizens-mandate) (CMS)
+  * [Messaging System](#messaging-system)
   * [Budget Explorer](#budget-explorer) (Custom) &#10003;
   * [Budget Connector](#budget-connector) (CMS)
   * [Budget Resources](#budget-resources) (CMS)
@@ -74,6 +75,10 @@ The CivicTech budget workgroup would produce a Toronto Budget portal with the fo
 ## Citizen's Mandate
 
 The Citizen's Mandate section of the portal would advance legal, social, political, economic and moral arguments and references in favour of citizen involvement in the budget process.
+
+## Messaging System
+
+Subscription service to provide information requested by users, like a newsfeed.
 
 ## Budget Explorer
 
