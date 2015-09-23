@@ -10,7 +10,7 @@ quick action on information -- dynamic
 
 twitter account hashtag builds topical mashups - haller, tabs toronto, go to budget portal to find this link
 
-problem statements, five y's, root cause analysis
+problem statements, [five why's](https://en.wikipedia.org/wiki/5_Whys), [root cause analysis](https://en.wikipedia.org/wiki/Root_cause_analysis)
 
 link topical intervention points to budget explorer objects
 
