@@ -1,5 +1,9 @@
 Sept 20, 2015, *by Henrik Bechmann*
 
+Use Typeform to collect stakeholder survey information
+
+problem statements, five y's, root cause analysis
+
 *This is a proposal, built on what has gone before, to invite active debate on the outlines of a development project for the year. The idea would be to implement the components based on priorities to be established, possibly over a number of years. This would naturally identify priorities for the current year.*
 
 *For latest product decision matrix see the [google spreadsheet](https://docs.google.com/spreadsheets/d/1H8Jk770V8UsfbhaySU-c1yl1DKrPnKW45awjuH5RA18/edit?usp=sharing). For other direct references see [Strategic Planning Metrics](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Planning-Metrics), [Project Focus Options](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Focus-Options), and [Key abstraction: program budget item](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/key-abstraction:-program-budget-item).*
@@ -94,6 +98,8 @@ This section would be for registered users, and would provide a facility to save
 ## Budget Events
 
 This section would provide organized access to information on the budget decision process, including council committee events, council events, special budget events, participatory budget events, etc. Organized by timeline and topic.
+
+intervention points - such as meetings
 
 ## Budget News
 
