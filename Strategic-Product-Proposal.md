@@ -2,6 +2,8 @@ Sept 20, 2015, *by Henrik Bechmann*
 
 Use Typeform to collect stakeholder survey information
 
+consider providing cso's and neighbourhood groups tools to engage their constituents
+
 change.org petitions notifications type mechanism
 
 quick action on information -- dynamic
