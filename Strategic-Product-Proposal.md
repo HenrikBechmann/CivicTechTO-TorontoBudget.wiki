@@ -1,21 +1,5 @@
 Sept 20, 2015, *by Henrik Bechmann*
 
-Use Typeform to collect stakeholder survey information
-
-consider providing cso's and neighbourhood groups tools to engage their constituents
-
-change.org petitions notifications type mechanism
-
-quick action on information -- dynamic
-
-twitter account hashtag builds topical mashups - haller, tabs toronto, go to budget portal to find this link
-
-problem statements, [five why's](https://en.wikipedia.org/wiki/5_Whys), [root cause analysis](https://en.wikipedia.org/wiki/Root_cause_analysis)
-
-link topical intervention points to budget explorer objects
-
-notification systems 
-
 *This is a proposal, built on what has gone before, to invite active debate on the outlines of a development project for the year. The idea would be to implement the components based on priorities to be established, possibly over a number of years. This would naturally identify priorities for the current year.*
 
 *For latest product decision matrix see the [google spreadsheet](https://docs.google.com/spreadsheets/d/1H8Jk770V8UsfbhaySU-c1yl1DKrPnKW45awjuH5RA18/edit?usp=sharing). For other direct references see [Strategic Planning Metrics](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Planning-Metrics), [Project Focus Options](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Focus-Options), and [Key abstraction: program budget item](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/key-abstraction:-program-budget-item).*
@@ -48,7 +32,9 @@ Several priority partners for our project have (in principle) been identified:
 * City frontline workers
 * Individual citizens
 
-Of these, the CSO's would presumably have the greatest ability to provide specific feedback to the project, and the greatest leverage to use the resulting resources in their budget engagement efforts. Therefore CSO's would make the most effective partners for our project (through the user team) in the short run.
+Of these, the CSO's would presumably have the greatest ability to provide specific feedback to the project, and the greatest leverage to use the resulting resources in their budget engagement efforts. Therefore CSO's would make the most effective partners for our project (through the user team) in the short run. However, CSO's may be too set in their ways to redirect resources to a shared development process.
+
+Consider providing cso's and neighbourhood groups tools to engage their constituents
 
 Examples of CSOs:
 * [Toronto Region Board of Trade](https://www.bot.com/)
@@ -78,7 +64,12 @@ The Citizen's Mandate section of the portal would advance legal, social, politic
 
 ## Messaging System
 
-Subscription service to provide information requested by users, like a newsfeed.
+Subscription service to provide information requested by users, like a newsfeed. 
+
+Consider:
+* change.org petitions notifications type mechanism
+* quick action on information -- dynamic
+* twitter account hashtag builds topical mashups - haller, tabs toronto, go to budget portal to find this link
 
 ## Budget Explorer
 
@@ -116,7 +107,7 @@ This section would be for registered users, and would provide a facility to save
 
 This section would provide organized access to information on the budget decision process, including council committee events, council events, special budget events, participatory budget events, etc. Organized by timeline and topic.
 
-intervention points - such as meetings
+identify intervention points - such as meetings where interested groups can participate in budget decisions. Link topical intervention points to budget explorer objects.
 
 ## Budget News
 
