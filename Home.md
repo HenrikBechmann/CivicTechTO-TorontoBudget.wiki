@@ -11,6 +11,7 @@ This wiki is a repository of planning documents for the project.
     - [Project Focus Options](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Focus-Options)
     - [Value Propositions](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Value-Propositions)
 - [Project Administration](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Administration)
+    - [User Stakeholder Team](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/User-Stakeholder-Team)
 - [Key Abstractions](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Key-abstractions)
     - [program budget item](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/key-abstraction:-program-budget-item)
 - Resources
