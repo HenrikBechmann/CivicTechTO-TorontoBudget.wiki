@@ -27,7 +27,7 @@ notification systems
 * [Website Portal](#website-portal) &#10003;
 * [Product Components](#product-components)
   * [Citizen's Mandate](#citizens-mandate) (CMS)
-  * [Messaging System](#messaging-system)
+  * [Messaging System](#messaging-system) (Custom)
   * [Budget Explorer](#budget-explorer) (Custom) &#10003;
   * [Budget Connector](#budget-connector) (CMS)
   * [Budget Resources](#budget-resources) (CMS)
