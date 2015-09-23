@@ -4,6 +4,7 @@ Sept 20, 2015, *by Henrik Bechmann*
 
 # Contents
 
+* [Background](#background)
 * [Strategic Partners](#strategic-partners)
 * [Website Portal](#website-portal) &#10003;
 * [Product Components](#product-components)
