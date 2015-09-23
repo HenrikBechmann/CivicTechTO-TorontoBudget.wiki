@@ -4,6 +4,8 @@ Use Typeform to collect stakeholder survey information
 
 change.org petitions notifications type mechanism
 
+quick action on information -- dynamic
+
 twitter account hashtag builds topical mashups - haller, tabs toronto, go to budget portal to find this link
 
 problem statements, five y's, root cause analysis
