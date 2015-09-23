@@ -2,9 +2,6 @@ Sept 20, 2015, *by Henrik Bechmann*
 
 *This is a proposal, built on what has gone before, to invite active debate on the outlines of a development project for the year. The idea would be to implement the components based on priorities to be established, possibly over a number of years. This would naturally identify priorities for the current year.*
 
-*For latest product decision matrix see the [google spreadsheet](https://docs.google.com/spreadsheets/d/1H8Jk770V8UsfbhaySU-c1yl1DKrPnKW45awjuH5RA18/edit?usp=sharing). For other direct references see [Strategic Planning Metrics](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Planning-Metrics), [Project Focus Options](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Focus-Options), and [Key abstraction: program budget item](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/key-abstraction:-program-budget-item).*
-
-
 # Contents
 
 * [Strategic Partners](#strategic-partners)
@@ -23,6 +20,16 @@ Sept 20, 2015, *by Henrik Bechmann*
   * [Participatory Budgets](#participatory-budgets) (CMS)
   * [Public Asset Maps](#public-asset-maps) (Research Project)
 * [Product Priorities](#product-priorities)
+
+# Background
+
+Much planning work has been done to develop context for selection of a product development project. See the links below, and the wiki in general, for details.
+
+The problem is generally that users who wish to influence the Toronto budget find that it is difficult to obtain clear facts related to any issue that they want to put forward. Furthermore receipt of timely information on intervention points and new topical information would be helpful, but is generally unavailable, or difficult to obtain.
+
+Our project is based on the assumption that a group of innovative people with the appropriate background and implementation can solve these problems.
+
+For latest product decision matrix see the [google spreadsheet](https://docs.google.com/spreadsheets/d/1H8Jk770V8UsfbhaySU-c1yl1DKrPnKW45awjuH5RA18/edit?usp=sharing). For other direct references see [Strategic Planning Metrics](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Planning-Metrics), [Project Focus Options](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Focus-Options), and [Key abstraction: program budget item](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/key-abstraction:-program-budget-item).
 
 # Strategic Partners
 
