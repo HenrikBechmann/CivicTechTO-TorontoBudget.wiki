@@ -9,7 +9,7 @@ Sept 20, 2015, *by Henrik Bechmann*
 * [Website Portal](#website-portal) &#10003;
 * [Product Components](#product-components)
   * [Citizen's Mandate](#citizens-mandate) (CMS)
-  * [Budget Explorer](#budget-explorer) (Custom)
+  * [Budget Explorer](#budget-explorer) (Custom) &#10003;
   * [Budget Messenger](#budget-messenger) (Custom)
   * [Budget Connector](#budget-connector) (CMS)
   * [Budget Resources](#budget-resources) (CMS)
