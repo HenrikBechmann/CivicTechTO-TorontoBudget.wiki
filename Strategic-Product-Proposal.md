@@ -9,8 +9,8 @@ Sept 20, 2015, *by Henrik Bechmann*
 * [Website Portal](#website-portal) &#10003;
 * [Product Components](#product-components)
   * [Citizen's Mandate](#citizens-mandate) (CMS)
-  * [Budget Messenger](#budget-messenger) (Custom)
   * [Budget Explorer](#budget-explorer) (Custom)
+  * [Budget Messenger](#budget-messenger) (Custom)
   * [Budget Connector](#budget-connector) (CMS)
   * [Budget Resources](#budget-resources) (CMS)
   * [Argument Assembler](#argument-assembler) (Custom?)
@@ -70,15 +70,6 @@ The CivicTech budget workgroup would produce a Toronto Budget portal with the fo
 
 The Citizen's Mandate section of the portal would advance legal, social, political, economic and moral arguments and references in favour of citizen involvement in the budget process.
 
-## Budget Messenger
-
-Subscription service to provide information requested by users, like a newsfeed. 
-
-Consider:
-* change.org petitions notifications type mechanism
-* quick action on information -- dynamic
-* twitter account hashtag builds topical mashups - haller, tabs toronto, go to budget portal to find this link
-
 ## Budget Explorer
 
 The Budget Explorer section of the portal would be the most innovative section. The Strategic Planning process has determined that the most effective tools for understanding the Toronto budget are *context* and *data visualization*.
@@ -98,6 +89,15 @@ All Standard Budget Units would be dynamically updated by fresh data feeds from 
 In addition, the Explorer would support Standard Staffing Budget Units (FTE's), and Standard Costing Units (from Financial Statements, in particular Expenses by Object), in formats compatible with the Standard Budget Units.
 
 Groupings should be based on natural, meaningful, taxonomies.
+
+## Budget Messenger
+
+Subscription service to provide information requested by users, like a newsfeed. 
+
+Consider:
+* change.org petitions notifications type mechanism
+* quick action on information -- dynamic
+* twitter account hashtag builds topical mashups - haller, tabs toronto, go to budget portal to find this link
 
 ## Budget Connector
 
