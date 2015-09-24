@@ -13,7 +13,7 @@ Sept 20, 2015, *by Henrik Bechmann*
   * [Budget Explorer](#budget-explorer) (Custom)
   * [Budget Connector](#budget-connector) (CMS)
   * [Budget Resources](#budget-resources) (CMS)
-  * [Budget Assembler](#budget-assembler) (Custom?)
+  * [Argument Assembler](#argument-assembler) (Custom?)
   * [Budget Events](#budget-events) (CMS)
   * [Budget News](#budget-news) (CMS)
   * [Budget Sandbox](#budget-sandbox) (Mashup)
@@ -107,7 +107,7 @@ The Budget Connector section would provide organized access to social media reso
 
 Budget resources would provide organized access to government and non-government resources that support or explain Toronto budget items. These would include http://tabstoronto.com.
 
-## Budget Assembler
+## Argument Assembler
 
 This section would be for registered users, and would provide a facility to save references to objects from the civictech Toronto Budget Portal, organized to support the development of the user's arguments on the budget. For example references to named Budget Explorer configurations could be stored here.
 
