@@ -97,7 +97,7 @@ Subscription service to provide information requested by users, like a newsfeed.
 Consider:
 * change.org petitions notifications type mechanism
 * quick action on information -- dynamic
-* twitter account hashtag builds topical mashups - haller, tabs toronto, go to budget portal to find this link
+* twitter account hashtag builds topical mashups - haller, tabs toronto; user go to budget portal to find these links
 
 ## Budget Connector
 
