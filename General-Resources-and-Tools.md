@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 ----
 
+[Donald Savoie](https://en.wikipedia.org/wiki/Donald_J._Savoie), Canadian author and expert on public administration
+
+----
+
 September 15, 2015, from Asher
 
 A timeline maker: http://timeline.knightlab.com/
