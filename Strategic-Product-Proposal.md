@@ -52,6 +52,9 @@ Examples of CSOs:
 * [Park People](http://www.parkpeople.ca/)
 * [Civic Action](http://civicaction.ca/)
 * [Social Planning Toronto](http://www.socialplanningtoronto.org/)
+* [United Way](http://www.unitedwaytyr.com/)
+* [Wellesley Institute](http://www.wellesleyinstitute.com/)
+* [Evergreen City Works](http://www.evergreen.ca/our-impact/cityworks/)
 * ...
 
 # Website Portal
