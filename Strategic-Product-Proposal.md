@@ -12,6 +12,7 @@ Sept 20, 2015, *by Henrik Bechmann*
   * [Budget Explorer](#budget-explorer) (Custom) &#10003;
   * [Budget Messenger](#budget-messenger) (Custom)
   * [Budget Connector](#budget-connector) (CMS)
+  * [Deputation Helper](#deputation-helper) (CMS)
   * [Budget Resources](#budget-resources) (CMS)
   * [Argument Assembler](#argument-assembler) (Custom?)
   * [Budget Events](#budget-events) (CMS)
@@ -102,6 +103,10 @@ Consider:
 ## Budget Connector
 
 The Budget Connector section would provide organized access to social media resources, directed to tags that relate to the Toronto Budget.
+
+## Deputation Helper
+
+The idea of the Deputation Helper is to provide resources and connections for people who want to prepare a deputation for City Council of one of its Committees. It would also provide support for the background research, and the background interactions with City officials before and after the deputations.
 
 ## Budget Resources
 
