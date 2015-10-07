@@ -10,6 +10,7 @@ This wiki is a repository of planning documents for the project.
     - [Strategic Product Proposal](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Product-Proposal) (7)
     - [Project Focus Options](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Focus-Options) (2)
     - [Value Propositions](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Value-Propositions) (5)
+- [Hacknight Summaries](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Hacknight-summaries)
 - [Project Administration](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Administration)
     - [User Stakeholder Team](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/User-Stakeholder-Team)
 - [Key Abstractions](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Key-abstractions)
