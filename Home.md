@@ -4,12 +4,12 @@ _The mission of this project is to provide a concrete assist to the Toronto Budg
 
 This wiki is a repository of planning documents for the project.
 
-- [Toronto Civic Tech Proposal: Toronto Budget Project](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Toronto-Civic-Tech-Proposal:-Toronto-Budget-Project)
-    - [Strategic Planning](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Planning) (1)
-    - [Strategic Planning Metrics](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Planning-Metrics) (3)
-    - [Strategic Product Proposal](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Product-Proposal) (5)
-    - [Project Focus Options](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Focus-Options) (2)
-    - [Value Propositions](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Value-Propositions) (4)
+- [Toronto Civic Tech Proposal: Toronto Budget Project](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Toronto-Civic-Tech-Proposal:-Toronto-Budget-Project) (1)
+    - [Strategic Planning](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Planning) (2)
+    - [Strategic Planning Metrics](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Planning-Metrics) (4)
+    - [Strategic Product Proposal](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Product-Proposal) (6)
+    - [Project Focus Options](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Focus-Options) (3)
+    - [Value Propositions](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Value-Propositions) (5)
 - [Project Administration](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Administration)
     - [User Stakeholder Team](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/User-Stakeholder-Team)
 - [Key Abstractions](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Key-abstractions)
