@@ -1,3 +1,5 @@
+This is a list of blog comments posted for each hacknight, about the proceedings of the Toronto Budget Workgroup.
+
 * [July 21](http://civictech.ca/2015/07/21/civic-tech-toronto-hacknight-july-21/#comment-2)
 * [July 28](http://civictech.ca/2015/07/29/civic-tech-toronto-hacknight-july-28/#comment-7)
 * [Aug 4](http://civictech.ca/2015/08/05/civic-tech-toronto-hacknight-august-4/#comment-15)
