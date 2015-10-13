@@ -10,7 +10,7 @@ _The numeric suffixes of the table of content items below indicate the approxima
     - [Strategic Planning](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Planning) (3)
     - [Strategic Planning Metrics](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Planning-Metrics) (4)
     - [Strategic Product Proposal](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Product-Proposal) (7)
-    - [Website portal features for public consideration](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Website-portal-features-for-public-consideration)
+    - [Website portal features for public consideration](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Website-portal-features-for-public-consideration) (8)
     - [Project Focus Options](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Focus-Options) (2)
     - [Value Propositions](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Value-Propositions) (5)
 - [Hacknight Summaries](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Hacknight-summaries)
