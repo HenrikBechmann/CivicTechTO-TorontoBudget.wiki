@@ -1,4 +1,4 @@
-_(with thanks to Ryan Bigge for the formulation)_
+_(with thanks to Ryan Bigge for the formulation; produced for consideration by public workshop Nov 10, 2915)_
 
 # October 12, 2015
 
