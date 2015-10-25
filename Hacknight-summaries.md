@@ -11,4 +11,6 @@ This is a list of blog comments posted for each hacknight, about the proceedings
 * [Sept 22](http://civictech.ca/2015/09/22/civic-tech-toronto-hacknight-september-22/#comment-34)
 * [Sept 29](http://civictech.ca/2015/09/30/civic-tech-toronto-hacknight-september-29/#comment-2057)
 * [Oct 6](http://civictech.ca/2015/10/06/civic-tech-toronto-hacknight-october-6/#comment-2221)
+* [Oct 13](http://civictech.ca/2015/10/13/civic-tech-toronto-hacknight-october-13/#comment-2385)
+* [Oct 20](http://civictech.ca/2015/10/20/civic-tech-toronto-hacknight-october-20/#comment-2579)
 
