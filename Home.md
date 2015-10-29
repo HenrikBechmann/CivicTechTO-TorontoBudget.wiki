@@ -8,6 +8,7 @@ This wiki is a repository of planning documents for the project.
 
 _The numeric suffixes of the table of content items below indicate the approximate order of development of the material._
 
+- [Problem Statements](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Problem-Statements)
 - [Toronto Civic Tech Proposal: Toronto Budget Project](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Toronto-Civic-Tech-Proposal:-Toronto-Budget-Project) (1)
     - [Strategic Planning](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Planning) (3)
     - [Strategic Planning Metrics](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Strategic-Planning-Metrics) (4)
