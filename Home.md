@@ -15,7 +15,6 @@ _The numeric suffixes of the table of content items below indicate the approxima
     - [Website portal features for public consideration](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Website-portal-features-for-public-consideration) (8)
     - [Project Focus Options](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Focus-Options) (2)
     - [Value Propositions](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Value-Propositions) (5)
-- [Hacknight Summaries](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Hacknight-summaries)
 - [Project Administration](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Project-Administration)
     - [User Stakeholder Team](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/User-Stakeholder-Team)
 - [Key Abstractions](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Key-abstractions)
@@ -24,3 +23,4 @@ _The numeric suffixes of the table of content items below indicate the approxima
     - [General Resources and Tools](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/General-Resources-and-Tools)
     - [Visualizations](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Visualizations)
     - [Third Party Tool Integration](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Third-Party-Tool-Integration)
+- [Hacknight Summaries](https://github.com/HenrikBechmann/CivicTechTO-TorontoBudget/wiki/Hacknight-summaries)
