@@ -1,0 +1,1 @@
+The City of Toronto Budget should be accessible in all ways to all Toronto citizens, in order to be optimized for the needs of those citizens, and therefore lead to best outcomes. Problems in general relate to barriers to accessibility.
