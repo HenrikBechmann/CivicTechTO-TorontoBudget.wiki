@@ -1,5 +1,9 @@
 This page is intended to hold references to articles, research reports, website resources etc. that could be used as general references in the design or build process.
 
+----
+
+Nov 3: Github repo for nyc checkbook app: https://github.com/NYCComptroller/Checkbook
+
 ---- 
 
 Oct 15, 2015: Google Visualization Tool API: https://developers.google.com/chart/
