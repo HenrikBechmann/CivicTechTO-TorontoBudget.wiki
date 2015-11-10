@@ -1,5 +1,8 @@
 This page is intended to hold references to articles, research reports, website resources etc. that could be used as general references in the design or build process.
 
+
+Nov 10: [Global Initiative for Financial Transparency](http://www.fiscaltransparency.net/)
+
 ----
 
 Nov 3: Github repo for nyc checkbook app: https://github.com/NYCComptroller/Checkbook
