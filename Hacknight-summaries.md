@@ -3,6 +3,7 @@ This is a list of blog comments posted for each hacknight, about the proceedings
 * [July 21](http://civictech.ca/2015/07/21/civic-tech-toronto-hacknight-july-21/#comment-2)
 * [July 28](http://civictech.ca/2015/07/29/civic-tech-toronto-hacknight-july-28/#comment-7)
 * [Aug 4](http://civictech.ca/2015/08/05/civic-tech-toronto-hacknight-august-4/#comment-15)
+* Aug 11, no notes
 * [Aug 18](http://civictech.ca/2015/08/18/civic-tech-toronto-hacknight-august-18/#comment-19)
 * [Aug 25](http://civictech.ca/2015/08/26/civic-tech-toronto-hacknight-august-25/#comment-21)
 * [Sept 1](http://civictech.ca/2015/09/02/civic-tech-toronto-hacknight-september-1/#comment-22)
@@ -13,4 +14,5 @@ This is a list of blog comments posted for each hacknight, about the proceedings
 * [Oct 6](http://civictech.ca/2015/10/06/civic-tech-toronto-hacknight-october-6/#comment-2221)
 * [Oct 13](http://civictech.ca/2015/10/13/civic-tech-toronto-hacknight-october-13/#comment-2385)
 * [Oct 20](http://civictech.ca/2015/10/20/civic-tech-toronto-hacknight-october-20/#comment-2579)
+* [Nov 3](http://civictech.ca/2015/11/04/civic-tech-toronto-hacknight-nov-3/#comment-2730)
 
