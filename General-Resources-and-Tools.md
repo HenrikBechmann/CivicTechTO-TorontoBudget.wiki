@@ -1,5 +1,9 @@
 This page is intended to hold references to articles, research reports, website resources etc. that could be used as general references in the design or build process.
 
+----
+
+Nov 11: Alex Todd shared his link on [Trust Enablement](http://trustenablement.com/index.htm). Relevant to budget processes, which have multiple trust issues (back-room dealing; window-dressing; resource-grabbing and the like)
+----
 
 Nov 10: [Global Initiative for Financial Transparency](http://www.fiscaltransparency.net/)
 
