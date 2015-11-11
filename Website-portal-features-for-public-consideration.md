@@ -12,4 +12,4 @@ _(with thanks to Ryan Bigge for the formulation; produced for consideration by p
 
 **City Staff Confidential**: A place where frontline staffers can state their views and conduct polls about issues
 
-**Deputation Scheduler** deputation scheduling system which has collaborative and social aspects
+**Deputation Scheduler**: deputation scheduling system which has collaborative and social aspects
