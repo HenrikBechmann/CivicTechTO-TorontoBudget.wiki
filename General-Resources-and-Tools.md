@@ -1,5 +1,12 @@
 This page is intended to hold references to articles, research reports, website resources etc. that could be used as general references in the design or build process.
 
+
+----
+
+Building approaches: [microservices pattern](http://microservices.io/patterns/microservices.html); also Martin Fowler on microservices](http://martinfowler.com/articles/microservices.html)
+
+This might have the advantage of helping to break development into small relatively independent pieces suitable for a volunteer environment
+
 ----
 
 Nov 11: Alex Todd shared his link on [Trust Enablement](http://trustenablement.com/index.htm). Relevant to budget processes, which have multiple trust issues (back-room dealing; window-dressing; resource-grabbing and the like)
