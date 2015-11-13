@@ -1,4 +1,4 @@
-_(with thanks to Ryan Bigge for the formulation; produced for consideration by public workshop Nov 10, 2015)_
+_(with thanks to Ryan Bigge for the formulation; produced for consideration by public workshop Nov 10, 2015; deputation activation was added after the workshop)_
 
 # October 12, 2015
 
