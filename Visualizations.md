@@ -1,4 +1,3 @@
-## September 6, 2015
 
 - David Dou has created a [treemap](https://public.tableau.com/profile/daviddou82#!/vizhome/CityBudgetToronto/Dashboard1) of the Toronto Budget from 2003 - 2015, based on my ‘better taxonomy’ data.
 - Asher Zafar has identified a promising portal at [Oakland California](http://openbudgetoakland.org/), implemented in part using the [R Language](https://en.wikipedia.org/wiki/R_(programming_language))
@@ -7,3 +6,4 @@
 - [OpenGov](http://opengov.com/)'s [PaloAlto portal](https://paloalto.opengov.com/transparency#/329/breakdown=3ae92313-04df-42e6-aaf9-6428e2d2c5b5&currentYearPeriod=years&currentYearAmount=cumulative&accountType=expenses&graph=stacked&selection=E1051FA4638D9E526E5F14ECB851EC22&legendSort=desc&saved_view=null&fiscal_start=earliest&fiscal_end=latest)
 - [opengov](http://opengov.com/blog/ohio-checkbooks-open-gov/)'s [ohio government checkbook level data tool](http://ohiotreasurer.gov/Transparency/Ohios-Online-Checkbook)
 - new york city's [checkbook app](http://checkbooknyc.com/)
+- great general example of clean data viz combined with stories: http://www.cpdb.co/landing/
