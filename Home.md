@@ -1,6 +1,6 @@
 Welcome to the CivicTechTO-TorontoBudget wiki!
 
-For additional material, see the project's [Google Drive Folder](https://drive.google.com/folderview?id=0B208oCU9D8OuSms5bEZxcnRLZzA&usp=sharing)
+For additional material, see the project's [Google Drive Folder](https://drive.google.com/folderview?id=0B208oCU9D8OuSms5bEZxcnRLZzA&usp=sharing). In particular see the Nov 10 Workshop [Analysis](https://docs.google.com/document/d/1-DtC1f09DqQOIWgRADLeN3NV3Jol8ADS8GYf7LySMPc/edit) and [Interpretation](https://docs.google.com/document/d/1YMk70pDcHuPz5ceC6J6yRmWipCKBhzIudb3FKAQT8UY/edit) documents for recent project planning material.
 
 _The mission of this project is to provide a concrete assist to the Toronto Budget process which will make it easier for Toronto citizens to contribute._
 
