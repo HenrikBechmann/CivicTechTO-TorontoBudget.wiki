@@ -4,6 +4,8 @@ This page is intended to hold references to articles, research reports, website 
 
 https://www.socrata.com/ A commercial open data company
 
+https://www.socrata.com/solutions/socrata-for-finance/
+
 ----
 
 Building approaches: [microservices pattern](http://microservices.io/patterns/microservices.html); also Martin Fowler on microservices](http://martinfowler.com/articles/microservices.html)
