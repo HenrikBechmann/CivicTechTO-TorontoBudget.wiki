@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 ----
 
+Great article in [spacing magazine](http://spacing.ca/toronto/2012/12/10/lorinc-building-a-better-budget-at-city-hall/) about potential improvements in toronto budget presentations. Lots of links to examples of sources for inspiration. Thanks to Leon for the reference!
+
+----
+
 https://www.socrata.com/ A commercial open data company
 
 https://www.socrata.com/solutions/socrata-for-finance/
