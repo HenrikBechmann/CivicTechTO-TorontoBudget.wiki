@@ -2,6 +2,9 @@ This page is intended to hold references to articles, research reports, website 
 
 ----
 
+Ontario's public [budget consultation](http://news.ontario.ca/mof/en/2015/12/help-develop-ontarios-budget.html?utm_source=digest&utm_medium=email&utm_campaign=o) site.
+----
+
 Great article in [spacing magazine](http://spacing.ca/toronto/2012/12/10/lorinc-building-a-better-budget-at-city-hall/) about potential improvements in toronto budget presentations. Lots of links to examples of sources for inspiration. Thanks to Leon for the reference!
 
 ----
