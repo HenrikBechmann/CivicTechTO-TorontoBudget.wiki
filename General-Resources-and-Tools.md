@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 ----
 
+Open North's 2015 [annual newsletter](https://docs.google.com/document/d/16y9XMBjCQclAvxf-0MIS14y4gT4ChjottGn9cbBfR2g/edit).
+
+----
+
 Ontario's public [budget consultation](http://news.ontario.ca/mof/en/2015/12/help-develop-ontarios-budget.html?utm_source=digest&utm_medium=email&utm_campaign=o) site.
 
 ----
