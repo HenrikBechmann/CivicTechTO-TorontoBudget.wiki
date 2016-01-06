@@ -32,3 +32,4 @@ This is a list of blog comments posted for each hacknight, about the proceedings
 # Production
 
 * [Dec 15](http://civictech.ca/2015/12/16/civic-tech-toronto-hacknight-dec-15/#comment-3869)
+* [Jan 5, 2016](http://civictech.ca/2016/01/06/hacknight-23/#comment-3918)
