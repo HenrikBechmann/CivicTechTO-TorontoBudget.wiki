@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 ----
 
+New [civic tech (budget modelling)](http://www.thenewirs.com/taxplan/new) app by the lead singer of Edward Sharpe and the Magnetic Zeros
+
+----
+
 [Richard Hydomako](http://www.meetup.com/opentoronto/members/66740942/)'s [Toronto Capital Budget Matrix](http://rhydomako.ca/to-capital-budget-2014/) (done for [open data book club](http://www.meetup.com/opentoronto/events/226812056/?read=1&_af=event&_af_eid=226812056&https=off))
 
 ----
