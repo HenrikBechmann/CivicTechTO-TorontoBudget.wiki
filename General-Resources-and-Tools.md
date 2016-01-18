@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 ----
 
+http://openbudgetoakland.org/what-we-do.html
+
+----
+
 New [civic tech (budget modelling)](http://www.thenewirs.com/taxplan/new) app by the lead singer of Edward Sharpe and the Magnetic Zeros
 
 ----
