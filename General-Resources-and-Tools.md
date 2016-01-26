@@ -2,6 +2,12 @@ This page is intended to hold references to articles, research reports, website 
 
 ----
 
+A whole list of tools from the good folks at openoakland:
+
+http://openbudgetoakland.org/tools-projects.html
+
+----
+
 budget related standards
 
 * http://fiscal.dataprotocols.org/
@@ -10,6 +16,8 @@ budget related standards
 * http://schemas.opendata.esd.org.uk/Spend
 * https://fedspendingtransparency.github.io/data-exchange-standard/
 * also [this](http://blog.okfn.org/2015/09/02/mapping-open-budget-data/) from below
+
+* http://community.openspending.org/resources/ (from the openbudgetoakland.org folks)
 
 ----
 
