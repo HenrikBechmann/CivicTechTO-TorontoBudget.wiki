@@ -1,3 +1,4 @@
+- sunburst visualization (using d3) http://bl.ocks.org/kerryrodden/7090426; may be a little overwhelming for many readers
 - https://timeline.knightlab.com/ pretty, concise timelines - used by oakland
 - [openspending.org](https://openspending.org/) ([github](https://github.com/openspending)) forwarded by the oakland folks
 - open budget [Sacramento](http://openbudgetsac.org/)
