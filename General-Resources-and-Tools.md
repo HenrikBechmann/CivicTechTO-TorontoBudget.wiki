@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 ----
 
+open plans, now closed http://openplans.org/ used by http://ideas.pbnyc.org/page/about
+
+----
+
 A whole list of tools from the good folks at openoakland:
 
 http://openbudgetoakland.org/tools-projects.html
