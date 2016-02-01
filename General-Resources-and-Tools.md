@@ -2,7 +2,7 @@ This page is intended to hold references to articles, research reports, website 
 
 ----
 
-open plans, now closed http://openplans.org/ used by http://ideas.pbnyc.org/page/about
+open plans, now closed http://openplans.org/ used by http://ideas.pbnyc.org/page/about{:target='_blank'}
 
 ----
 
