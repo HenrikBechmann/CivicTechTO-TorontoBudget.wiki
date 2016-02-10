@@ -37,3 +37,4 @@ This is a list of blog comments posted for each hacknight, about the proceedings
 
 * [Jan 5, 2016](http://civictech.ca/2016/01/06/hacknight-23/#comment-3918)
 * [Jan 19](http://civictech.ca/2016/01/20/hacknight-25-jan-19/#comment-3971)
+* [Feb 9](http://civictech.ca/2016/02/10/hacknight-28-feb-9/#comment-4024)
