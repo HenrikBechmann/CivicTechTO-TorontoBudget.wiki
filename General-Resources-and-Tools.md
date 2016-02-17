@@ -1,5 +1,7 @@
 This page is intended to hold references to articles, research reports, website resources etc. that could be used as general references in the design or build process.
 
+
+Jupyter: ([example](http://nbviewer.jupyter.org/urls/gist.githubusercontent.com/wlach/7a1c9bbfc45ebffa9d86/raw/d24f9c345ed8558869d54675864c8c1879079f59/total%2520change.ipynb)) (through William Lachance)
 ----
 
 Plotly: https://plot.ly/javascript/ (through William Lachance)
