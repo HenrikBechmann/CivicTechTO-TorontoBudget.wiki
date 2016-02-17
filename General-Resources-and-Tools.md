@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 ----
 
+Plotly: https://plot.ly/javascript/ (through William Lachance)
+
+----
+
 open plans, now closed http://openplans.org/ used by http://ideas.pbnyc.org/page/about
 
 ----
