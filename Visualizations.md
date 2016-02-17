@@ -1,4 +1,4 @@
-
+- by William LaChance: https://plot.ly/~WilliamLachance/92/city-budget-broad-categories-year-over-year/
 - Gar Lui created this visualizations a few years ago: http://lonelydatum.com/visualize/budget/
 - sunburst visualization (using d3) http://bl.ocks.org/kerryrodden/7090426; may be a little overwhelming for many readers
 - https://timeline.knightlab.com/ pretty, concise timelines - used by oakland
