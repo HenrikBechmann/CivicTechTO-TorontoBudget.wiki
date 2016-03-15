@@ -1,3 +1,4 @@
+- http://rhydomako.ca/to-preliminary-operating-budget-2016/
 - Toronto [capital budget](http://toronto-capital-budget.lonelydatum.com/) visualization by Gar Lui
 - by William LaChance: https://plot.ly/~WilliamLachance/92/city-budget-broad-categories-year-over-year/
 - Gar Lui created this visualizations a few years ago: http://lonelydatum.com/visualize/budget/
