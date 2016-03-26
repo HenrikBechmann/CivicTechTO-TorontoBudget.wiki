@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 ----
 
+[Development Seed](https://developmentseed.org/) for high-octane use of open source tools, including prose.io
+
+----
+
 http://nicolas.kruchten.com/pivottable/examples/ for analytics
 
 ----
