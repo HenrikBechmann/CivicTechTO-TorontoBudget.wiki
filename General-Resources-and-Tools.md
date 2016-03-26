@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 ----
 
+http://nicolas.kruchten.com/pivottable/examples/
+
+----
+
 AAA Protection tool (Authentication, Authorization, Accounting) http://lemonldap-ng.org/welcome/ (through Marc Lijour
 
 ----
