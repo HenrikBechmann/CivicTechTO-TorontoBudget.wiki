@@ -2,7 +2,7 @@ This page is intended to hold references to articles, research reports, website 
 
 ----
 
-http://nicolas.kruchten.com/pivottable/examples/
+http://nicolas.kruchten.com/pivottable/examples/ for analytics
 
 ----
 
