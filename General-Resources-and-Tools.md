@@ -18,7 +18,7 @@ AAA Protection tool (Authentication, Authorization, Accounting) http://lemonldap
 
 ----
 
-[Jupyter](http://jupyter.org/): ([docs](http://jupyter.readthedocs.org/en/latest/index.html), [example](http://nbviewer.jupyter.org/urls/gist.githubusercontent.com/wlach/7a1c9bbfc45ebffa9d86/raw/d24f9c345ed8558869d54675864c8c1879079f59/total%2520change.ipynb)) (through William Lachance)
+[Jupyter](http://jupyter.org/): ([docs](http://jupyter.readthedocs.org/en/latest/index.html), [example](http://nbviewer.jupyter.org/urls/gist.githubusercontent.com/wlach/7a1c9bbfc45ebffa9d86/raw/d24f9c345ed8558869d54675864c8c1879079f59/total%2520change.ipynb)) (through William Lachance) including jupyter notebook. Tools for data massaging and presentation.
 
 ----
 
