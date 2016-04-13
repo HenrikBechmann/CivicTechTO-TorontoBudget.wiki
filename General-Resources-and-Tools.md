@@ -1,5 +1,9 @@
 This page is intended to hold references to articles, research reports, website resources etc. that could be used as general references in the design or build process.
 
+-----
+
+https://www.civicdashboards.com/ (by opengov.com) a compendium of data available to provide context to civic budget and financial data.
+
 ----
 
 http://editdata.org/ edit json and csv data
