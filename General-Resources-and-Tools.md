@@ -4,6 +4,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+http://tabula.technology/ for extracting tabular data from pdf
+
+-----
+
 https://www.civicdashboards.com/ (by opengov.com) a compendium of data available to provide context to civic budget and financial data.
 
 ----
