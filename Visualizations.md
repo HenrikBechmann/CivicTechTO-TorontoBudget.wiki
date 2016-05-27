@@ -1,3 +1,5 @@
+- http://www.obudget.org/#main//2016/en?toggle=0, very cool d3 bubble charts, through
+    - http://opendatahandbook.org/value-stories/en/israel-budget/ from @jherskow
 - [Mississauga Open Data Portal] (http://data.mississauga.opendata.arcgis.com/)
 - http://rhydomako.ca/to-capital-budget-2014/ ([Richard Hydomako](http://www.meetup.com/opentoronto/members/66740942/))
 - http://rhydomako.ca/to-preliminary-operating-budget-2016/
