@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+https://amara.org/en/ caption and translate videos
+
+-----
+
 http://www.sociuspro.ca/index.php
 
 -----
