@@ -1,5 +1,11 @@
 This page is intended to hold references to articles, research reports, website resources etc. that could be used as general references in the design or build process.
 
+-----
+
+http://www.sociuspro.ca/index.php
+
+-----
+
 [Citygram](https://github.com/codeforamerica/citygram/wiki/Getting-Started-with-Citygram) for collecting and notifying about open data
 
 -----
