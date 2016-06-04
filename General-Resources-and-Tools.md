@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+https://hackdesign.org/ design tips
+
+-----
+
 [city subject thesaurus](http://www1.toronto.ca/wps/portal/contentonly?vgnextoid=5cdbe49bf2f35310VgnVCM1000003dd60f89RCRD&vgnextchannel=1a66e03bb8d1e310VgnVCM10000071d60f89RCRD)
 
 -----
