@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+http://communitydata.ca/ community data program, for statscan data
+
+-----
+
 https://hackdesign.org/ design tips
 
 -----
