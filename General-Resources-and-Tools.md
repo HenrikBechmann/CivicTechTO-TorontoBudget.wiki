@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+open graph protocol to support sharing: http://ogp.me/
+
+-----
+
 http://communitydata.ca/ community data program, for statscan data
 
 -----
