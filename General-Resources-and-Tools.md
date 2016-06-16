@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+http://www.local.gov.uk/productivity/-/journal_content/56/10180/6357119/ARTICLE local government association in england -- digitization
+
+-----
+
 http://www.internationalbudget.org/ International open budget partnership
 
 -----
