@@ -18,7 +18,7 @@ https://hackdesign.org/ design tips
 
 -----
 
-https://testmysite.thinkwithgoogle.com/
+https://testmysite.thinkwithgoogle.com/ test site for mobile attributes
 
 -----
 
