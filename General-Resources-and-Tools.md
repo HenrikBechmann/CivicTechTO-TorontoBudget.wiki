@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+https://blockstack.org/ "Build decentralized, server-less apps by plugging into Blockstack's services for identity, naming, storage, and authentication."
+
+-----
+
 http://www.local.gov.uk/productivity/-/journal_content/56/10180/6357119/ARTICLE local government association in england -- digitization
 
 -----
