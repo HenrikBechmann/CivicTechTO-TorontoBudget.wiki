@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+http://opensupporter.org/ developing standard api for cause-based orgs
+
+-----
+
 https://blockstack.org/ "Build decentralized, server-less apps by plugging into Blockstack's services for identity, naming, storage, and authentication."
 
 -----
