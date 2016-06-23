@@ -6,6 +6,8 @@ http://opensupporter.org/ developing standard api for cause-based orgs
 
 -----
 
+https://www.ethereum.org/ blockchain app platform
+
 https://blockstack.org/ "Build decentralized, server-less apps by plugging into Blockstack's services for identity, naming, storage, and authentication."
 
 -----
