@@ -52,6 +52,8 @@ http://www.sociuspro.ca/index.php
 
 http://tabula.technology/ for extracting tabular data from pdf
 
+https://pdftables.com/ (paid service)
+
 -----
 
 https://www.civicdashboards.com/ (by opengov.com) a compendium of data available to provide context to civic budget and financial data.
