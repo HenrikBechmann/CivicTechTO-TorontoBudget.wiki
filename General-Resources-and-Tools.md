@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+http://vizuly.io/weighted-tree-demo/ hierarchical visualization example for budget data based on d3
+
+-----
+
 http://opensupporter.org/ developing standard api for cause-based orgs
 
 -----
