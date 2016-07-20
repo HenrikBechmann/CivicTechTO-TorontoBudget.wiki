@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+https://thomaslevine.com/!/socrata-products/#semi-open-data-about-pricing-of-open-data
+
+-----
+
 http://vizuly.io/weighted-tree-demo/ hierarchical visualization example for budget data based on d3
 
 -----
