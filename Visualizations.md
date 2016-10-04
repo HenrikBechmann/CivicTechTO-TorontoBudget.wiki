@@ -1,3 +1,5 @@
+
+- https://yanisvaroufakis.eu/2016/10/02/transparent-budgeting-at-its-best-the-city-of-barcelona-is-showing-the-way/
 - http://www.govtech.com/civic/Low-Cost-Budget-Visualization-Tool-Gains-Momentum.html, for example http://albemarle.smartcville.com/revenues
 - http://arlingtonvisualbudget.org/revenues
 - http://www.obudget.org/#main//2016/en?toggle=0, very cool d3 bubble charts, through
