@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+https://www.civichacking.guide/ excellent ebook by a civil servant for civil servants
+
+-----
+
 http://www.opengovpartnership.org/
 
 -----
