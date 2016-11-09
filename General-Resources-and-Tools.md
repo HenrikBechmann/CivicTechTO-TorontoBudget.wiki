@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+https://ballotpedia.org/Ballotpedia:About an analogous initiative about politics
+
+-----
+
 Steve Ballmer's USAFacts project: http://business.financialpost.com/news/economy/numbers-obsessed-steve-ballmer-plans-to-make-america-excel-again-with-open-data
 
 -----
