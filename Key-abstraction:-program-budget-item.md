@@ -92,4 +92,4 @@ some framework items could be inherited from higher level items
 
 #Key Abstraction: OLAP Cube
 
-    https://en.wikipedia.org/wiki/OLAP_cube
+- https://en.wikipedia.org/wiki/OLAP_cube
