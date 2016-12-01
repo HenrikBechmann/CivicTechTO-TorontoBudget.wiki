@@ -88,3 +88,8 @@ some framework items could be inherited from higher level items
 - *see also*
 - *contacts*
 - *comparisons*
+
+
+#Key Abstraction: OLAP Cube
+
+    https://en.wikipedia.org/wiki/OLAP_cube
