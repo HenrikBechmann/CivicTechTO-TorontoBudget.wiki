@@ -1,3 +1,4 @@
+- http://openbudgets.eu/post/2016/11/18/OBEU-prototype-launch/
 - https://municipalmoney.gov.za/
 - https://www.ontario.ca/page/public-accounts-ontario
 - https://yanisvaroufakis.eu/2016/10/02/transparent-budgeting-at-its-best-the-city-of-barcelona-is-showing-the-way/
