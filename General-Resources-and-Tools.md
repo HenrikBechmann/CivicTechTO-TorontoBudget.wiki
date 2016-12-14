@@ -2,7 +2,8 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
-Responsible data https://responsibledata.io/forums/data-visualization/
+- Responsible data https://responsibledata.io/forums/data-visualization/
+- handy handbook https://responsibledata.io/resources/handbook/
 
 -----
 
