@@ -1,3 +1,4 @@
+- http://economicdashboard.alberta.ca/
 - http://openbudgets.eu/post/2016/11/18/OBEU-prototype-launch/
 - https://municipalmoney.gov.za/
 - https://www.ontario.ca/page/public-accounts-ontario
