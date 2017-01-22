@@ -2,6 +2,14 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+[Competitive Call Awards & Sole Source Contracts](http://www1.toronto.ca/wps/portal/contentonly?vgnextoid=c6b032d0b6d1e310VgnVCM10000071d60f89RCRD)
+
+-----
+
+http://www.thesunshinelist.com/ca
+
+-----
+
 http://www.collaborationforimpact.com/collective-impact/
 
 -----
