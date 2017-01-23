@@ -1,3 +1,4 @@
+- https://www.tbs-sct.gc.ca/ems-sgd/edb-bdd/index-eng.html#explore-people-total Government of canada staffing and cost bubble visualization
 - http://economicdashboard.alberta.ca/
 - http://openbudgets.eu/post/2016/11/18/OBEU-prototype-launch/
 - https://municipalmoney.gov.za/
