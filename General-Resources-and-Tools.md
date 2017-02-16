@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+http://kaggle.com data science support website
+
+-----
+
 https://en.wikipedia.org/wiki/Infographic
 
 -----
