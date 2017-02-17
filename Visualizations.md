@@ -1,3 +1,4 @@
+- [viz of budget votes](https://twitter.com/MichaelPolanyi/status/832360784508358656/photo/1)
 - https://www.tbs-sct.gc.ca/ems-sgd/edb-bdd/index-eng.html#explore-people-total Government of canada staffing and cost bubble visualization
 - http://economicdashboard.alberta.ca/
 - http://openbudgets.eu/post/2016/11/18/OBEU-prototype-launch/
