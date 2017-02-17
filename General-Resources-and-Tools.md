@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+https://www.tensorflow.org/ Google AI
+
+-----
+
 https://github.com/Quartz/bad-data-guide
 
 -----
