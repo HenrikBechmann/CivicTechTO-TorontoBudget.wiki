@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+Free troll-fighting software from Google https://www.wired.com/2017/02/googles-troll-fighting-ai-now-belongs-world/
+
+-----
+
 https://www.tensorflow.org/ Google AI
 
 -----
