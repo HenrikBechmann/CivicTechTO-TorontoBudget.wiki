@@ -2,7 +2,7 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
-[WhitestormJS](https://whsjs.readme.io/docs) is a framework for 3D web apps built with Three.js technology.
+[WhitestormJS](https://whsjs.readme.io/docs) is a framework for dynamic 3D web apps built with Three.js technology.
 
 -----
 
