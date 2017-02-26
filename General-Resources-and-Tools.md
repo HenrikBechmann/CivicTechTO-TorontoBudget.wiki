@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+https://redash.io/ open data viz tool
+
+-----
+
 [the elm language](https://guide.elm-lang.org/)
 
 -----
