@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+collaborative approach http://www.fii.org/  https://www.uptogether.org/
+
+-----
+
 https://github.com/WZBSocialScienceCenter/pdftabextract extract ocr preprocessed data
 
 -----
