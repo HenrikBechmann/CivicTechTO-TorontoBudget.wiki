@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+https://www.placespeak.com/about/ platform for consultations and collaboration
+
+-----
+
 collaborative approach http://www.fii.org/  https://www.uptogether.org/
 
 -----
