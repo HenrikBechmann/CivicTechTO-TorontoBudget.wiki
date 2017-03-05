@@ -1,3 +1,4 @@
+- oecd paper on visualizations https://www.oecd.org/gov/budgeting/All%20presentations.pdf
 - edmonton, powered by socrata http://budget.edmonton.ca/#!/year/default
 - http://treasury.io/
 - [viz of budget votes](https://twitter.com/MichaelPolanyi/status/832360784508358656/photo/1)
