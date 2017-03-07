@@ -1,3 +1,4 @@
+- http://datausa.io powered by http://macro.media.mit.edu/
 - oecd paper on visualizations https://www.oecd.org/gov/budgeting/All%20presentations.pdf
 - edmonton, powered by socrata http://budget.edmonton.ca/#!/year/default
 - http://treasury.io/
