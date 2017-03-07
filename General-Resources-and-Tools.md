@@ -2,6 +2,11 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+govt of canada open data consultation report -- very detailed and useful
+http://open.canada.ca/en/content/what-we-heard-summary-report-open-government-consultations-march-31-july-15-2016?utm_source=referral&utm_campaign=WWHBiPlan&utm_medium=email&utm_content=opengovteam
+
+-----
+
 https://www.placespeak.com/about/ platform for consultations and collaboration
 
 -----
