@@ -1,5 +1,9 @@
 This page is intended to hold references to articles, research reports, website resources etc. that could be used as general references in the design or build process.
 
+----
+
+https://pdftables.com/ pdf to excel
+
 -----
 
 govt of canada open data consultation report -- very detailed and useful
