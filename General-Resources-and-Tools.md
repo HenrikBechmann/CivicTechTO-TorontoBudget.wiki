@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 ----
 
+http://frictionlessdata.io/ open data standards and tools
+
+----
+
 https://pdftables.com/ pdf to excel
 
 -----
