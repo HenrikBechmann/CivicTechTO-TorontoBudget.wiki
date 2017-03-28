@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 ----
 
+Flourish https://flourish.studio/ looks like it's based on WebGL
+
+----
+
 http://frictionlessdata.io/ open data standards and tools
 
 ----
