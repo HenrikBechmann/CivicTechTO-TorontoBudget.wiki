@@ -1,3 +1,4 @@
+- https://data.gov.sg/ singapore data portal
 - https://talks.ontario.ca/ budget talks ontario
 - https://www.wikibudgets.org/ (uk)
 - http://budget.taipei/ explained [here](http://sayit.archive.tw/20170208-rufus-pollock-visit#s31688) - see treemap with breadcrumbs, and details under each selection. Also bubble charts with interactive popups.
