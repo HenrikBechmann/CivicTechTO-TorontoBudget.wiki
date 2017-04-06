@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 ----
 
+material design color tool https://material.io/color/#!
+
+----
+
 - [Google data warehouse tools](https://cloud.google.com/bigquery/)
 - [Amazon data warehouse tools](https://aws.amazon.com/redshift/?sc_channel=PS&sc_campaign=acquisition_CA&sc_publisher=google&sc_medium=redshift_b&sc_content=redshift_e&sc_detail=amazon%20redshift&sc_category=redshift&sc_segment=186405288918&sc_matchtype=e&sc_country=CA&s_kwcid=AL!4422!3!186405288918!e!!g!!amazon%20redshift&ef_id=WF6gEAAAAVgXoyyw:20170403205109:s)
 
