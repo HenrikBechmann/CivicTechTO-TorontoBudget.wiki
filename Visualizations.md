@@ -1,3 +1,11 @@
+From Toronto Financial Planning presentation at Investing in Toronto event April 22, 2017
+
+- https://opendata.cityofnewyork.us/
+- http://www.checkbooknyc.com/spending_landing/yeartype/B/year/118
+- https://performance.seattle.gov/
+- https://www.boston.gov/cityscore
+- https://data.baltimorecity.gov/
+-----
 - https://usafacts.org
 - https://data.gov.sg/ singapore data portal
 - https://talks.ontario.ca/ budget talks ontario
