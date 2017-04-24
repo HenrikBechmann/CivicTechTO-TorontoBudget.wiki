@@ -1,3 +1,7 @@
+- https://data.cityofchicago.org socrata portal
+- [budget graph example](https://data.cityofchicago.org/Administration-Finance/Budget-2017-Budget-Ordinance-Appropriations-Graph/cg7p-2mtc)
+- http://dev.cityofchicago.org/ dev portal
+
 From Toronto Financial Planning presentation at Investing in Toronto event April 22, 2017
 
 - https://opendata.cityofnewyork.us/
