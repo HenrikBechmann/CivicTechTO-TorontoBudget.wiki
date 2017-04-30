@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+London School of Economics on the need for [quality open data](http://blogs.lse.ac.uk/impactofsocialsciences/2017/04/26/in-order-to-fully-realise-the-value-of-open-data-researchers-must-first-address-the-quality-of-the-datasets/?platform=hootsuite)
+
+-----
+
 http://ethelo.org/ decision process support tool
 
 ----
