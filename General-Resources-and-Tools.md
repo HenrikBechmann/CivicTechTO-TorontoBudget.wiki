@@ -2,6 +2,16 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+[McKinsey podcast](http://www.mckinsey.com/industries/public-sector/our-insights/making-government-for-the-people?cid=other-eml-alt-mip-mck-oth-1704&hlkid=dae1156664aa4ea08f7a4792e587647a&hctky=1180701&hdpid=2e14e007-9622-46d5-8291-83ccdc7ae6e5)
+
+digital + digital identity; 
+citizen lifecycle view; 
+strategy, analytics, transformation; 
+government ‘metabolic rate’; 
+agility
+
+-----
+
 London School of Economics on the need for [quality open data](http://blogs.lse.ac.uk/impactofsocialsciences/2017/04/26/in-order-to-fully-realise-the-value-of-open-data-researchers-must-first-address-the-quality-of-the-datasets/?platform=hootsuite)
 
 -----
