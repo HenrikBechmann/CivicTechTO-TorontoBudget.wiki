@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+password generator strengthen password http://preshing.com/20110811/xkcd-password-generator/
+
+-----
+
 [McKinsey podcast](http://www.mckinsey.com/industries/public-sector/our-insights/making-government-for-the-people?cid=other-eml-alt-mip-mck-oth-1704&hlkid=dae1156664aa4ea08f7a4792e587647a&hctky=1180701&hdpid=2e14e007-9622-46d5-8291-83ccdc7ae6e5)
 
 digital + digital identity; 
