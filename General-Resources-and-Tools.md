@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+https://medium.com/sidewalk-talk/a-first-step-toward-creating-a-digital-planning-laboratory-is-populating-it-beeb87d485f1
+
+-----
+
 password generator strengthen password http://preshing.com/20110811/xkcd-password-generator/
 
 -----
