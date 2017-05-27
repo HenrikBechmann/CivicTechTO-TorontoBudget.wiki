@@ -2,7 +2,24 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
-https://medium.com/sidewalk-talk/a-first-step-toward-creating-a-digital-planning-laboratory-is-populating-it-beeb87d485f1
+For ui design:
+
+draw.io:
+https://chrome.google.com/webstore/detail/drawio-diagrams/onlkggianjhjenigcpigpjehhpplldkc?hl=en
+it allows you to do simple wireframes and flows using the built in drawing tools
+
+For drawing/branding or detailed wireframing you can check out:
+https://vectr.com/
+https://wireframe.cc/
+They both work online, are limited in scope and easy to use, and can be shared across users
+
+lastly, for real-time collaboration, theres an amazing new UX tool out called figma:
+https://www.figma.com/
+its meant more for user interface design, but the drawing tools are strong enough to be used for many purposes including wireframing – but the really dope thing about this one is that multiple users can work on the same project at the same time (each user's cursor has their name attached to it so you can see what they're doing)
+
+-----
+
+population synthesizer: https://medium.com/sidewalk-talk/a-first-step-toward-creating-a-digital-planning-laboratory-is-populating-it-beeb87d485f1
 
 -----
 
