@@ -1,3 +1,4 @@
+- imfg data viz project http://munkschool.utoronto.ca/imfg/research/data-visualizations/
 - http://torontosvitalsigns.ca/
 
 - https://research.google.com/bigpicture/
