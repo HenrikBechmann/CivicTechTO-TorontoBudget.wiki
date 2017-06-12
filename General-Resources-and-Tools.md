@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+http://municipalinnovators.ca/aboutmic platform for municipal employees on innovation
+
+-----
+
 For ui design:
 
 draw.io:
