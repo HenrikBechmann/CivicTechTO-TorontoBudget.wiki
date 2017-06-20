@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+https://taiga.io/ for project management
+
+-----
+
 http://municipalinnovators.ca/aboutmic platform for municipal employees on innovation
 
 -----
