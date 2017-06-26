@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+https://www.onlineocr.net/ free online ocr service. Tip - only upload the page you really want; otherwise it takes too long.
+
+-----
+
 https://taiga.io/ for project management
 
 -----
