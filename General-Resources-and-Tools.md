@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+https://www.ontario.ca/page/digital-service-standard Guidelines for online services
+
+-----
+
 https://spreadshare.co/ find and share spreadsheets
 
 -----
