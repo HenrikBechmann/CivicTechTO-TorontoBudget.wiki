@@ -2,7 +2,7 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
-https://plot.ly/products/dash/
+https://plot.ly/products/dash/ (no coding required)
 
 -----
 
