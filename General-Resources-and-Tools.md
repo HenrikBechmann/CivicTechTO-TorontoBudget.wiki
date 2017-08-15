@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+How to tell stories with data: http://blogs.ischool.berkeley.edu/i247s12/files/2012/03/InteractiveJournalism_Presentation.pdf
+
+-----
+
 https://plot.ly/products/dash/ (no coding required)
 
 -----
