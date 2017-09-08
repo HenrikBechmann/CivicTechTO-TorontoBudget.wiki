@@ -2,6 +2,10 @@ This page is intended to hold references to articles, research reports, website 
 
 -----
 
+Common Language Guide to Municipal Financial Statements http://www.mah.gov.on.ca/Page15026.aspx
+
+-----
+
 Google data studio https://datastudio.google.com/navigation/reporting
 
 -----
