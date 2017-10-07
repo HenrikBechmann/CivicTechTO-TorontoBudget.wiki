@@ -1,3 +1,4 @@
+- http://www.govtech.com/biz/ClearGov-Opens-Nationwide-Database-to-Compare-Government-Revenue-and-Spending.html government comparisons
 - beta from ont govt granular data project (may expire) http://www.eo-geohub.com/datasets/8b761f1d4ba7400380a866075e4022fa
 - https://communityprofiles.planning.nyc.gov/
 - https://data.lcb.wa.gov/stories/s/WSLCB-Marijuana-Dashboard/hbnp-ia6v/ 
