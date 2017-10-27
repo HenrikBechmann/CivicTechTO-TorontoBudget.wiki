@@ -2,6 +2,8 @@ This page is intended to hold references to articles, research reports, website 
 
 - https://specs.frictionlessdata.io/fiscal-data-package/ open data spec for fiscal data
 
+- https://openspending.org/ uses the fiscal data package
+
 - https://www.peakdemocracy.co/ Open Town Hall is a service that governments use to get citizen feedback
 
 - toronto can do better http://torontocandobetter.ca/
