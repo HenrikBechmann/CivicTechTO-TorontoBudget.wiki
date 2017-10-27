@@ -1,3 +1,4 @@
+- http://www.investopedia.com/ good example of explanatory pages
 - http://explorer.openbudgetsac.org/ a good clean explorer
 - http://www.opendisclosure.io/#!/ tracking political donations
 - guelph performance dashboard http://guelph.ca/city-hall/city-administrators-office/strategic-planning-corporate-initiatives/public-reporting/performance-dashboard/
