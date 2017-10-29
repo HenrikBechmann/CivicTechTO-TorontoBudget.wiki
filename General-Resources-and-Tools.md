@@ -1,5 +1,7 @@
 This page is intended to hold references to articles, research reports, website resources etc. that could be used as general references in the design or build process.
 
+- https://reactstrap.github.io/ react + bootstrap components
+
 - https://represent.opennorth.ca/ open north open data portal; based on extractions more than files.
 
 - https://specs.frictionlessdata.io/fiscal-data-package/ open data spec for fiscal data
