@@ -1,3 +1,5 @@
+
+- open data and api from paris france https://opendata.paris.fr/explore/dataset/bugdet-votes-principaux/table/?disjunctive.exercice_comptable&disjunctive.chapitre_budgetaire_cle&disjunctive.chapitre_budgetaire_texte&disjunctive.nature_budgetaire_texte&disjunctive.fonction_texte
 - http://www.investopedia.com/ good example of explanatory pages
 - http://explorer.openbudgetsac.org/ a good clean explorer
 - http://www.opendisclosure.io/#!/ tracking political donations
