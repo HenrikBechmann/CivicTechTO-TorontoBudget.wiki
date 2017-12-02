@@ -1,4 +1,6 @@
-This page is intended to hold references to articles, research reports, website resources etc. that could be used as general references in the design or build process.
+This page is intended to hold references to articles, research reports, website resources etc. that could be used as general references in the design or build process. 
+
+- https://knightfoundation.org/features/civictechbiz/ principles of non-profit corporate sustainability
 
 - [Community Toolbox](http://ctb.ku.edu/en/table-of-contents)
 
