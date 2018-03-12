@@ -1,3 +1,5 @@
+
+- https://www.usaspending.gov/#/explorer 
 - Govt of Canada viz and data access https://www.tbs-sct.gc.ca/ems-sgd/edb-bdd/index-eng.html#orgs/dept/128/infograph/intro
 - open data and api from paris france https://opendata.paris.fr/explore/dataset/bugdet-votes-principaux/table/?disjunctive.exercice_comptable&disjunctive.chapitre_budgetaire_cle&disjunctive.chapitre_budgetaire_texte&disjunctive.nature_budgetaire_texte&disjunctive.fonction_texte
 - http://www.investopedia.com/ good example of explanatory pages
