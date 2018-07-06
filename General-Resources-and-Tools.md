@@ -1,5 +1,7 @@
 This page is intended to hold references to articles, research reports, website resources etc. that could be used as general references in the design or build process. 
 
+- bbc research and education space (RES) https://bbcarchdev.github.io/res/products
+
 - https://www.ontario.ca/page/inclusive-design-toolkit
 
 - http://cjworkbench.org/ computational journalism
